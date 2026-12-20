@@ -1,7 +1,7 @@
 {
   "kode": "sawit",
   "nama": "Sawit",
-  "versi": 1,
+  "versi": 2,
   "satuan": [
     "ton",
     "kg"
@@ -21,12 +21,12 @@
   ],
   "mutu": [
     {
-      "kode": "mentah",
-      "label": "Mentah"
-    },
-    {
       "kode": "matang",
       "label": "Matang"
+    },
+    {
+      "kode": "mentah",
+      "label": "Mentah"
     },
     {
       "kode": "lewat-matang",
