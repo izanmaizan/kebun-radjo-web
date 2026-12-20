@@ -3,20 +3,188 @@
     {
       "kode": "kopi",
       "nama": "Kopi",
+      "versi": 2,
+      "ukuran_byte": 59019
+    },
+    {
+      "kode": "alpukat",
+      "nama": "Alpukat",
       "versi": 1,
-      "ukuran_byte": 58306
+      "ukuran_byte": 173341
+    },
+    {
+      "kode": "aren",
+      "nama": "Aren",
+      "versi": 1,
+      "ukuran_byte": 197116
+    },
+    {
+      "kode": "cengkeh",
+      "nama": "Cengkeh",
+      "versi": 1,
+      "ukuran_byte": 305237
+    },
+    {
+      "kode": "duku",
+      "nama": "Duku",
+      "versi": 1,
+      "ukuran_byte": 114097
+    },
+    {
+      "kode": "durian",
+      "nama": "Durian",
+      "versi": 1,
+      "ukuran_byte": 78413
+    },
+    {
+      "kode": "gambir",
+      "nama": "Gambir",
+      "versi": 1,
+      "ukuran_byte": 156930
+    },
+    {
+      "kode": "jambu-biji",
+      "nama": "Jambu biji",
+      "versi": 1,
+      "ukuran_byte": 32183
+    },
+    {
+      "kode": "jambu-mete",
+      "nama": "Jambu mete",
+      "versi": 1,
+      "ukuran_byte": 109771
     },
     {
       "kode": "jeruk",
       "nama": "Jeruk",
+      "versi": 2,
+      "ukuran_byte": 166825
+    },
+    {
+      "kode": "kakao",
+      "nama": "Kakao",
       "versi": 1,
-      "ukuran_byte": 166332
+      "ukuran_byte": 131442
+    },
+    {
+      "kode": "karet",
+      "nama": "Karet",
+      "versi": 1,
+      "ukuran_byte": 105859
+    },
+    {
+      "kode": "kayu-manis",
+      "nama": "Kayu manis",
+      "versi": 1,
+      "ukuran_byte": 60159
+    },
+    {
+      "kode": "kelapa",
+      "nama": "Kelapa",
+      "versi": 1,
+      "ukuran_byte": 90986
+    },
+    {
+      "kode": "kelengkeng",
+      "nama": "Kelengkeng",
+      "versi": 1,
+      "ukuran_byte": 119791
+    },
+    {
+      "kode": "kemiri",
+      "nama": "Kemiri",
+      "versi": 1,
+      "ukuran_byte": 102296
+    },
+    {
+      "kode": "lada",
+      "nama": "Lada",
+      "versi": 1,
+      "ukuran_byte": 69996
+    },
+    {
+      "kode": "mangga",
+      "nama": "Mangga",
+      "versi": 1,
+      "ukuran_byte": 61235
+    },
+    {
+      "kode": "manggis",
+      "nama": "Manggis",
+      "versi": 1,
+      "ukuran_byte": 180615
+    },
+    {
+      "kode": "markisa",
+      "nama": "Markisa",
+      "versi": 1,
+      "ukuran_byte": 131242
+    },
+    {
+      "kode": "nangka",
+      "nama": "Nangka",
+      "versi": 1,
+      "ukuran_byte": 161108
+    },
+    {
+      "kode": "nilam",
+      "nama": "Nilam",
+      "versi": 1,
+      "ukuran_byte": 152382
+    },
+    {
+      "kode": "pala",
+      "nama": "Pala",
+      "versi": 1,
+      "ukuran_byte": 79726
+    },
+    {
+      "kode": "pepaya",
+      "nama": "Pepaya",
+      "versi": 1,
+      "ukuran_byte": 123857
+    },
+    {
+      "kode": "pinang",
+      "nama": "Pinang",
+      "versi": 1,
+      "ukuran_byte": 120749
+    },
+    {
+      "kode": "pisang",
+      "nama": "Pisang",
+      "versi": 1,
+      "ukuran_byte": 152825
+    },
+    {
+      "kode": "rambutan",
+      "nama": "Rambutan",
+      "versi": 1,
+      "ukuran_byte": 97893
+    },
+    {
+      "kode": "salak",
+      "nama": "Salak",
+      "versi": 1,
+      "ukuran_byte": 55438
     },
     {
       "kode": "sawit",
       "nama": "Sawit",
-      "versi": 2,
-      "ukuran_byte": 279669
+      "versi": 3,
+      "ukuran_byte": 280105
+    },
+    {
+      "kode": "teh",
+      "nama": "Teh",
+      "versi": 1,
+      "ukuran_byte": 181801
+    },
+    {
+      "kode": "vanili",
+      "nama": "Vanili",
+      "versi": 1,
+      "ukuran_byte": 175111
     }
   ]
 }

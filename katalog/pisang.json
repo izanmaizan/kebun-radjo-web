@@ -1,0 +1,83 @@
+{
+  "kode": "pisang",
+  "nama": "Pisang",
+  "versi": 1,
+  "satuan": [
+    "kg"
+  ],
+  "umur_berbuah_tahun": 1,
+  "gambar": "gambar/pisang.jpg",
+  "kredit_gambar": "Foto: Mike Finn, CC BY 2.0, Wikimedia Commons",
+  "bentuk_panen": [
+    {
+      "kode": "tandan",
+      "label": "Tandan"
+    },
+    {
+      "kode": "sisir",
+      "label": "Sisir"
+    }
+  ],
+  "mutu": [
+    {
+      "kode": "grade-a",
+      "label": "Grade A"
+    },
+    {
+      "kode": "grade-b",
+      "label": "Grade B"
+    },
+    {
+      "kode": "grade-c",
+      "label": "Grade C"
+    },
+    {
+      "kode": "afkir",
+      "label": "Afkir"
+    }
+  ],
+  "varietas": [
+    {
+      "kode": "Raja",
+      "label": "Raja"
+    },
+    {
+      "kode": "Kepok",
+      "label": "Kepok"
+    },
+    {
+      "kode": "Ambon",
+      "label": "Ambon"
+    },
+    {
+      "kode": "Barangan",
+      "label": "Barangan"
+    },
+    {
+      "kode": "Cavendish",
+      "label": "Cavendish"
+    },
+    {
+      "kode": "Tanduk",
+      "label": "Tanduk"
+    },
+    {
+      "kode": "Lokal",
+      "label": "Lokal"
+    }
+  ],
+  "perawatan": [
+    {
+      "kode": "jarang-anakan",
+      "label": "Penjarangan anakan"
+    },
+    {
+      "kode": "potong-jantung",
+      "label": "Pemotongan jantung"
+    },
+    {
+      "kode": "bungkus-tandan",
+      "label": "Pembungkusan tandan"
+    }
+  ]
+}

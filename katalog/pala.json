@@ -1,0 +1,83 @@
+{
+  "kode": "pala",
+  "nama": "Pala",
+  "versi": 1,
+  "satuan": [
+    "kg"
+  ],
+  "umur_berbuah_tahun": 6,
+  "gambar": "gambar/pala.jpg",
+  "kredit_gambar": "Foto: Fpalli, CC BY-SA 3.0, Wikimedia Commons",
+  "bentuk_panen": [
+    {
+      "kode": "biji",
+      "label": "Biji pala kering"
+    },
+    {
+      "kode": "fuli",
+      "label": "Fuli kering"
+    },
+    {
+      "kode": "gelondong",
+      "label": "Pala gelondong"
+    },
+    {
+      "kode": "daging",
+      "label": "Daging buah"
+    }
+  ],
+  "mutu": [
+    {
+      "kode": "abcd",
+      "label": "ABCD (biji utuh)"
+    },
+    {
+      "kode": "sound",
+      "label": "Sound (sehat)"
+    },
+    {
+      "kode": "bwp",
+      "label": "BWP (pecah/keriput)"
+    },
+    {
+      "kode": "rimpel",
+      "label": "Rimpel"
+    }
+  ],
+  "varietas": [
+    {
+      "kode": "Banda",
+      "label": "Banda"
+    },
+    {
+      "kode": "Tidore 1",
+      "label": "Tidore 1"
+    },
+    {
+      "kode": "Ternate 1",
+      "label": "Ternate 1"
+    },
+    {
+      "kode": "Makian",
+      "label": "Makian"
+    },
+    {
+      "kode": "Fakfak",
+      "label": "Fakfak"
+    },
+    {
+      "kode": "Lokal",
+      "label": "Lokal"
+    }
+  ],
+  "perawatan": [
+    {
+      "kode": "penggerek",
+      "label": "Pengendalian penggerek batang"
+    },
+    {
+      "kode": "atur-naungan",
+      "label": "Pengaturan naungan"
+    }
+  ]
+}

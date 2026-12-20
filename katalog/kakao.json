@@ -1,0 +1,95 @@
+{
+  "kode": "kakao",
+  "nama": "Kakao",
+  "versi": 1,
+  "satuan": [
+    "kg"
+  ],
+  "umur_berbuah_tahun": 3,
+  "gambar": "gambar/kakao.jpg",
+  "kredit_gambar": "Foto: Hanay, CC BY-SA 4.0, Wikimedia Commons",
+  "bentuk_panen": [
+    {
+      "kode": "biji-basah",
+      "label": "Biji basah"
+    },
+    {
+      "kode": "biji-fermentasi",
+      "label": "Biji kering fermentasi"
+    },
+    {
+      "kode": "biji-asalan",
+      "label": "Biji kering asalan"
+    }
+  ],
+  "mutu": [
+    {
+      "kode": "mutu-1",
+      "label": "Mutu I"
+    },
+    {
+      "kode": "mutu-2",
+      "label": "Mutu II"
+    },
+    {
+      "kode": "mutu-3",
+      "label": "Mutu III"
+    },
+    {
+      "kode": "sub-standar",
+      "label": "Sub standar"
+    }
+  ],
+  "varietas": [
+    {
+      "kode": "Sulawesi 1",
+      "label": "Sulawesi 1"
+    },
+    {
+      "kode": "Sulawesi 2",
+      "label": "Sulawesi 2"
+    },
+    {
+      "kode": "MCC 01",
+      "label": "MCC 01"
+    },
+    {
+      "kode": "MCC 02",
+      "label": "MCC 02"
+    },
+    {
+      "kode": "ICCRI 03",
+      "label": "ICCRI 03"
+    },
+    {
+      "kode": "ICCRI 04",
+      "label": "ICCRI 04"
+    },
+    {
+      "kode": "ICCRI 07",
+      "label": "ICCRI 07"
+    },
+    {
+      "kode": "Lokal",
+      "label": "Lokal"
+    }
+  ],
+  "perawatan": [
+    {
+      "kode": "sarungisasi",
+      "label": "Sarungisasi buah"
+    },
+    {
+      "kode": "sanitasi-buah",
+      "label": "Sanitasi buah busuk"
+    },
+    {
+      "kode": "sambung-samping",
+      "label": "Sambung samping"
+    },
+    {
+      "kode": "atur-naungan",
+      "label": "Pengaturan naungan"
+    }
+  ]
+}

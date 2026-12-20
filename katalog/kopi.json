@@ -1,7 +1,7 @@
 {
   "kode": "kopi",
   "nama": "Kopi",
-  "versi": 1,
+  "versi": 2,
   "satuan": [
     "kg"
   ],
@@ -64,12 +64,56 @@
     {
       "kode": "Robusta",
       "label": "Robusta"
+    },
+    {
+      "kode": "Kartika 2",
+      "label": "Kartika 2"
+    },
+    {
+      "kode": "Abesinia 3",
+      "label": "Abesinia 3"
+    },
+    {
+      "kode": "USDA 762",
+      "label": "USDA 762"
+    },
+    {
+      "kode": "Komasti",
+      "label": "Komasti"
+    },
+    {
+      "kode": "BP 42",
+      "label": "BP 42"
+    },
+    {
+      "kode": "BP 358",
+      "label": "BP 358"
+    },
+    {
+      "kode": "BP 534",
+      "label": "BP 534"
+    },
+    {
+      "kode": "BP 936",
+      "label": "BP 936"
+    },
+    {
+      "kode": "Lokal",
+      "label": "Lokal"
     }
   ],
   "perawatan": [
     {
       "kode": "wiwil",
       "label": "Wiwil (buang tunas air)"
+    },
+    {
+      "kode": "rorak",
+      "label": "Pembuatan rorak"
+    },
+    {
+      "kode": "atur-naungan",
+      "label": "Pengaturan naungan"
     }
   ]
 }

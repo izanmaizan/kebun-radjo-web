@@ -1,0 +1,79 @@
+{
+  "kode": "alpukat",
+  "nama": "Alpukat",
+  "versi": 1,
+  "satuan": [
+    "kg"
+  ],
+  "umur_berbuah_tahun": 4,
+  "gambar": "gambar/alpukat.jpg",
+  "kredit_gambar": "Foto: Forest and Kim Starr, CC BY 3.0, Wikimedia Commons",
+  "bentuk_panen": [
+    {
+      "kode": "buah-segar",
+      "label": "Buah segar"
+    }
+  ],
+  "mutu": [
+    {
+      "kode": "grade-a",
+      "label": "Grade A"
+    },
+    {
+      "kode": "grade-b",
+      "label": "Grade B"
+    },
+    {
+      "kode": "grade-c",
+      "label": "Grade C"
+    },
+    {
+      "kode": "afkir",
+      "label": "Afkir"
+    }
+  ],
+  "varietas": [
+    {
+      "kode": "Mentega",
+      "label": "Mentega"
+    },
+    {
+      "kode": "Miki",
+      "label": "Miki"
+    },
+    {
+      "kode": "Pluwang",
+      "label": "Pluwang"
+    },
+    {
+      "kode": "Kendil",
+      "label": "Kendil"
+    },
+    {
+      "kode": "Wina",
+      "label": "Wina"
+    },
+    {
+      "kode": "Aligator",
+      "label": "Aligator"
+    },
+    {
+      "kode": "Hass",
+      "label": "Hass"
+    },
+    {
+      "kode": "Mega Murapi",
+      "label": "Mega Murapi"
+    },
+    {
+      "kode": "Lokal",
+      "label": "Lokal"
+    }
+  ],
+  "perawatan": [
+    {
+      "kode": "penjarangan-buah",
+      "label": "Penjarangan buah"
+    }
+  ]
+}

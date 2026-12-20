@@ -1,0 +1,71 @@
+{
+  "kode": "kayu-manis",
+  "nama": "Kayu manis",
+  "versi": 1,
+  "satuan": [
+    "kg"
+  ],
+  "umur_berbuah_tahun": 6,
+  "gambar": "gambar/kayu-manis.jpg",
+  "kredit_gambar": "Foto: Luc Viatour, CC BY-SA 3.0, Wikimedia Commons",
+  "bentuk_panen": [
+    {
+      "kode": "kulit-batang",
+      "label": "Kulit batang kering"
+    },
+    {
+      "kode": "kulit-dahan",
+      "label": "Kulit dahan kering"
+    },
+    {
+      "kode": "kulit-ranting",
+      "label": "Kulit ranting kering"
+    },
+    {
+      "kode": "daun",
+      "label": "Daun"
+    }
+  ],
+  "mutu": [
+    {
+      "kode": "ka",
+      "label": "KA"
+    },
+    {
+      "kode": "kb",
+      "label": "KB"
+    },
+    {
+      "kode": "kc",
+      "label": "KC"
+    },
+    {
+      "kode": "asalan",
+      "label": "Asalan"
+    }
+  ],
+  "varietas": [
+    {
+      "kode": "Burmannii merah",
+      "label": "Burmannii merah"
+    },
+    {
+      "kode": "Burmannii hijau",
+      "label": "Burmannii hijau"
+    },
+    {
+      "kode": "Lokal",
+      "label": "Lokal"
+    }
+  ],
+  "perawatan": [
+    {
+      "kode": "pangkas-bawah",
+      "label": "Pemangkasan cabang bawah"
+    },
+    {
+      "kode": "penggerek",
+      "label": "Pengendalian penggerek batang"
+    }
+  ]
+}

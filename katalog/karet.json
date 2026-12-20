@@ -1,0 +1,103 @@
+{
+  "kode": "karet",
+  "nama": "Karet",
+  "versi": 1,
+  "satuan": [
+    "kg"
+  ],
+  "umur_berbuah_tahun": 5,
+  "gambar": "gambar/karet.jpg",
+  "kredit_gambar": "Foto: Vyacheslav Argenberg, CC BY 4.0, Wikimedia Commons",
+  "bentuk_panen": [
+    {
+      "kode": "lateks",
+      "label": "Lateks kebun"
+    },
+    {
+      "kode": "lump",
+      "label": "Lump mangkok"
+    },
+    {
+      "kode": "slab",
+      "label": "Slab"
+    },
+    {
+      "kode": "sit",
+      "label": "Sit angin/asap"
+    }
+  ],
+  "mutu": [
+    {
+      "kode": "mutu-1",
+      "label": "Mutu I"
+    },
+    {
+      "kode": "mutu-2",
+      "label": "Mutu II"
+    },
+    {
+      "kode": "mutu-3",
+      "label": "Mutu III"
+    },
+    {
+      "kode": "mutu-4",
+      "label": "Mutu IV"
+    }
+  ],
+  "varietas": [
+    {
+      "kode": "IRR 112",
+      "label": "IRR 112"
+    },
+    {
+      "kode": "IRR 118",
+      "label": "IRR 118"
+    },
+    {
+      "kode": "IRR 220",
+      "label": "IRR 220"
+    },
+    {
+      "kode": "PB 260",
+      "label": "PB 260"
+    },
+    {
+      "kode": "PB 340",
+      "label": "PB 340"
+    },
+    {
+      "kode": "BPM 24",
+      "label": "BPM 24"
+    },
+    {
+      "kode": "RRIC 100",
+      "label": "RRIC 100"
+    },
+    {
+      "kode": "GT 1",
+      "label": "GT 1"
+    },
+    {
+      "kode": "Lokal",
+      "label": "Lokal"
+    }
+  ],
+  "perawatan": [
+    {
+      "kode": "buka-sadap",
+      "label": "Pembukaan bidang sadap"
+    },
+    {
+      "kode": "stimulan",
+      "label": "Stimulan lateks"
+    },
+    {
+      "kode": "jap",
+      "label": "Pengendalian jamur akar putih"
+    },
+    {
+      "kode": "kering-alur",
+      "label": "Penanganan kering alur sadap"
+    }
+  ]
+}

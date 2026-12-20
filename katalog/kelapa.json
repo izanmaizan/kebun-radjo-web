@@ -1,0 +1,96 @@
+{
+  "kode": "kelapa",
+  "nama": "Kelapa",
+  "versi": 1,
+  "satuan": [
+    "kg",
+    "ton"
+  ],
+  "umur_berbuah_tahun": 5,
+  "gambar": "gambar/kelapa.jpg",
+  "kredit_gambar": "Foto: Ivar Leidus, CC BY-SA 4.0, Wikimedia Commons",
+  "bentuk_panen": [
+    {
+      "kode": "butir",
+      "label": "Kelapa butir"
+    },
+    {
+      "kode": "kopra",
+      "label": "Kopra"
+    },
+    {
+      "kode": "kelapa-muda",
+      "label": "Kelapa muda"
+    },
+    {
+      "kode": "sabut",
+      "label": "Sabut"
+    }
+  ],
+  "mutu": [
+    {
+      "kode": "mutu-1",
+      "label": "Mutu I"
+    },
+    {
+      "kode": "mutu-2",
+      "label": "Mutu II"
+    },
+    {
+      "kode": "mutu-3",
+      "label": "Mutu III"
+    },
+    {
+      "kode": "asalan",
+      "label": "Asalan"
+    }
+  ],
+  "varietas": [
+    {
+      "kode": "Dalam",
+      "label": "Dalam"
+    },
+    {
+      "kode": "Dalam Mapanget",
+      "label": "Dalam Mapanget"
+    },
+    {
+      "kode": "Dalam Bali",
+      "label": "Dalam Bali"
+    },
+    {
+      "kode": "Genjah Kuning Nias",
+      "label": "Genjah Kuning Nias"
+    },
+    {
+      "kode": "Genjah Hijau",
+      "label": "Genjah Hijau"
+    },
+    {
+      "kode": "Genjah Raja",
+      "label": "Genjah Raja"
+    },
+    {
+      "kode": "Hibrida PB 121",
+      "label": "Hibrida PB 121"
+    },
+    {
+      "kode": "Kopyor",
+      "label": "Kopyor"
+    },
+    {
+      "kode": "Lokal",
+      "label": "Lokal"
+    }
+  ],
+  "perawatan": [
+    {
+      "kode": "kumbang-tanduk",
+      "label": "Pengendalian kumbang tanduk"
+    },
+    {
+      "kode": "bersih-mahkota",
+      "label": "Pembersihan mahkota"
+    }
+  ]
+}

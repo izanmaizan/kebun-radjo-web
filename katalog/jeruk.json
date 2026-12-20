@@ -1,7 +1,7 @@
 {
   "kode": "jeruk",
   "nama": "Jeruk",
-  "versi": 1,
+  "versi": 2,
   "satuan": [
     "kg"
   ],
@@ -52,6 +52,34 @@
     {
       "kode": "Nipis",
       "label": "Nipis"
+    },
+    {
+      "kode": "Siam Pontianak",
+      "label": "Siam Pontianak"
+    },
+    {
+      "kode": "Siam Banjar",
+      "label": "Siam Banjar"
+    },
+    {
+      "kode": "Keprok Batu 55",
+      "label": "Keprok Batu 55"
+    },
+    {
+      "kode": "Keprok Garut",
+      "label": "Keprok Garut"
+    },
+    {
+      "kode": "Keprok Terigas",
+      "label": "Keprok Terigas"
+    },
+    {
+      "kode": "Lemon",
+      "label": "Lemon"
+    },
+    {
+      "kode": "Lokal",
+      "label": "Lokal"
     }
   ],
   "perawatan": [

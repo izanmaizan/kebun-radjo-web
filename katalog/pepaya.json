@@ -1,0 +1,58 @@
+{
+  "kode": "pepaya",
+  "nama": "Pepaya",
+  "versi": 1,
+  "satuan": [
+    "kg"
+  ],
+  "umur_berbuah_tahun": 1,
+  "gambar": "gambar/pepaya.jpg",
+  "kredit_gambar": "Foto: David J. Stang, CC BY-SA 4.0, Wikimedia Commons",
+  "bentuk_panen": [
+    {
+      "kode": "buah-segar",
+      "label": "Buah segar"
+    }
+  ],
+  "mutu": [
+    {
+      "kode": "grade-a",
+      "label": "Grade A"
+    },
+    {
+      "kode": "grade-b",
+      "label": "Grade B"
+    },
+    {
+      "kode": "grade-c",
+      "label": "Grade C"
+    },
+    {
+      "kode": "afkir",
+      "label": "Afkir"
+    }
+  ],
+  "varietas": [
+    {
+      "kode": "Calina (IPB 9)",
+      "label": "Calina (IPB 9)"
+    },
+    {
+      "kode": "California",
+      "label": "California"
+    },
+    {
+      "kode": "Merah Delima",
+      "label": "Merah Delima"
+    },
+    {
+      "kode": "Bangkok",
+      "label": "Bangkok"
+    },
+    {
+      "kode": "Lokal",
+      "label": "Lokal"
+    }
+  ],
+  "perawatan": []
+}

@@ -1,0 +1,42 @@
+{
+  "kode": "kemiri",
+  "nama": "Kemiri",
+  "versi": 1,
+  "satuan": [
+    "kg"
+  ],
+  "umur_berbuah_tahun": 4,
+  "gambar": "gambar/kemiri.jpg",
+  "kredit_gambar": "Foto: Randal, CC0, Wikimedia Commons",
+  "bentuk_panen": [
+    {
+      "kode": "gelondong",
+      "label": "Kemiri gelondong"
+    },
+    {
+      "kode": "kupas",
+      "label": "Kemiri kupas"
+    }
+  ],
+  "mutu": [
+    {
+      "kode": "utuh",
+      "label": "Utuh"
+    },
+    {
+      "kode": "campuran",
+      "label": "Campuran"
+    },
+    {
+      "kode": "pecah",
+      "label": "Pecah"
+    }
+  ],
+  "varietas": [
+    {
+      "kode": "Lokal",
+      "label": "Lokal"
+    }
+  ],
+  "perawatan": []
+}

@@ -1,0 +1,62 @@
+{
+  "kode": "nilam",
+  "nama": "Nilam",
+  "versi": 1,
+  "satuan": [
+    "kg"
+  ],
+  "umur_berbuah_tahun": 1,
+  "gambar": "gambar/nilam.jpg",
+  "kredit_gambar": "Foto: Steffen Bauer SaatPilot, CC BY 4.0, Wikimedia Commons",
+  "bentuk_panen": [
+    {
+      "kode": "daun-basah",
+      "label": "Daun basah"
+    },
+    {
+      "kode": "daun-kering",
+      "label": "Daun kering"
+    },
+    {
+      "kode": "minyak",
+      "label": "Minyak nilam"
+    }
+  ],
+  "mutu": [
+    {
+      "kode": "mutu-1",
+      "label": "Mutu I"
+    },
+    {
+      "kode": "mutu-2",
+      "label": "Mutu II"
+    }
+  ],
+  "varietas": [
+    {
+      "kode": "Tapak Tuan",
+      "label": "Tapak Tuan"
+    },
+    {
+      "kode": "Lhokseumawe",
+      "label": "Lhokseumawe"
+    },
+    {
+      "kode": "Sidikalang",
+      "label": "Sidikalang"
+    },
+    {
+      "kode": "Patchoulina 1",
+      "label": "Patchoulina 1"
+    },
+    {
+      "kode": "Patchoulina 2",
+      "label": "Patchoulina 2"
+    },
+    {
+      "kode": "Lokal",
+      "label": "Lokal"
+    }
+  ],
+  "perawatan": []
+}

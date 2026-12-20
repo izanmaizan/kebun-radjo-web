@@ -1,0 +1,58 @@
+{
+  "kode": "gambir",
+  "nama": "Gambir",
+  "versi": 1,
+  "satuan": [
+    "kg"
+  ],
+  "umur_berbuah_tahun": 2,
+  "gambar": "gambar/gambir.jpg",
+  "kredit_gambar": "Foto: Si Gam, CC BY-SA 4.0, Wikimedia Commons",
+  "bentuk_panen": [
+    {
+      "kode": "daun",
+      "label": "Daun dan ranting segar"
+    },
+    {
+      "kode": "gambir-kering",
+      "label": "Gambir kering"
+    }
+  ],
+  "mutu": [
+    {
+      "kode": "mutu-1",
+      "label": "Mutu I"
+    },
+    {
+      "kode": "mutu-2",
+      "label": "Mutu II"
+    },
+    {
+      "kode": "asalan",
+      "label": "Asalan"
+    }
+  ],
+  "varietas": [
+    {
+      "kode": "Udang",
+      "label": "Udang"
+    },
+    {
+      "kode": "Riau",
+      "label": "Riau"
+    },
+    {
+      "kode": "Cubadak",
+      "label": "Cubadak"
+    },
+    {
+      "kode": "Riau Mancik",
+      "label": "Riau Mancik"
+    },
+    {
+      "kode": "Lokal",
+      "label": "Lokal"
+    }
+  ],
+  "perawatan": []
+}

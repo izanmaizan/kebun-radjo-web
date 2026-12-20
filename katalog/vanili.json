@@ -1,0 +1,71 @@
+{
+  "kode": "vanili",
+  "nama": "Vanili",
+  "versi": 1,
+  "satuan": [
+    "kg"
+  ],
+  "umur_berbuah_tahun": 3,
+  "gambar": "gambar/vanili.jpg",
+  "kredit_gambar": "Foto: Sunil Elias, CC BY-SA 3.0, Wikimedia Commons",
+  "bentuk_panen": [
+    {
+      "kode": "polong-basah",
+      "label": "Polong basah"
+    },
+    {
+      "kode": "polong-kering",
+      "label": "Polong kering (curing)"
+    }
+  ],
+  "mutu": [
+    {
+      "kode": "mutu-1",
+      "label": "Mutu I"
+    },
+    {
+      "kode": "mutu-2",
+      "label": "Mutu II"
+    },
+    {
+      "kode": "mutu-3",
+      "label": "Mutu III"
+    },
+    {
+      "kode": "mutu-4",
+      "label": "Mutu IV"
+    }
+  ],
+  "varietas": [
+    {
+      "kode": "Vania 1",
+      "label": "Vania 1"
+    },
+    {
+      "kode": "Vania 2",
+      "label": "Vania 2"
+    },
+    {
+      "kode": "Alor",
+      "label": "Alor"
+    },
+    {
+      "kode": "Lokal",
+      "label": "Lokal"
+    }
+  ],
+  "perawatan": [
+    {
+      "kode": "penyerbukan",
+      "label": "Penyerbukan bunga"
+    },
+    {
+      "kode": "atur-sulur",
+      "label": "Pengaturan sulur"
+    },
+    {
+      "kode": "busuk-batang",
+      "label": "Pengendalian busuk batang"
+    }
+  ]
+}

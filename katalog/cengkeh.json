@@ -1,0 +1,79 @@
+{
+  "kode": "cengkeh",
+  "nama": "Cengkeh",
+  "versi": 1,
+  "satuan": [
+    "kg"
+  ],
+  "umur_berbuah_tahun": 4,
+  "gambar": "gambar/cengkeh.jpg",
+  "kredit_gambar": "Foto: Arie Basuki, CC BY-SA 4.0, Wikimedia Commons",
+  "bentuk_panen": [
+    {
+      "kode": "bunga-basah",
+      "label": "Bunga basah"
+    },
+    {
+      "kode": "bunga-kering",
+      "label": "Bunga kering"
+    },
+    {
+      "kode": "gagang",
+      "label": "Gagang kering"
+    },
+    {
+      "kode": "daun",
+      "label": "Daun gugur"
+    }
+  ],
+  "mutu": [
+    {
+      "kode": "mutu-1",
+      "label": "Mutu I"
+    },
+    {
+      "kode": "mutu-2",
+      "label": "Mutu II"
+    },
+    {
+      "kode": "mutu-3",
+      "label": "Mutu III"
+    }
+  ],
+  "varietas": [
+    {
+      "kode": "Zanzibar",
+      "label": "Zanzibar"
+    },
+    {
+      "kode": "Sikotok",
+      "label": "Sikotok"
+    },
+    {
+      "kode": "Siputih",
+      "label": "Siputih"
+    },
+    {
+      "kode": "Afo",
+      "label": "Afo"
+    },
+    {
+      "kode": "Lokal",
+      "label": "Lokal"
+    }
+  ],
+  "perawatan": [
+    {
+      "kode": "penggerek",
+      "label": "Pengendalian penggerek batang"
+    },
+    {
+      "kode": "bpkc",
+      "label": "Pengendalian penyakit BPKC"
+    },
+    {
+      "kode": "siram-kemarau",
+      "label": "Penyiraman musim kemarau"
+    }
+  ]
+}

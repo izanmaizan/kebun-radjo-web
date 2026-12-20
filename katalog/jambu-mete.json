@@ -1,0 +1,62 @@
+{
+  "kode": "jambu-mete",
+  "nama": "Jambu mete",
+  "versi": 1,
+  "satuan": [
+    "kg"
+  ],
+  "umur_berbuah_tahun": 3,
+  "gambar": "gambar/jambu-mete.jpg",
+  "kredit_gambar": "Foto: Wilfredo Rodríguez (Wilfredor), CC0, Wikimedia Commons",
+  "bentuk_panen": [
+    {
+      "kode": "gelondong",
+      "label": "Gelondong mete"
+    },
+    {
+      "kode": "kacang",
+      "label": "Kacang mete"
+    },
+    {
+      "kode": "buah-semu",
+      "label": "Buah semu"
+    }
+  ],
+  "mutu": [
+    {
+      "kode": "mutu-1",
+      "label": "Mutu I"
+    },
+    {
+      "kode": "mutu-2",
+      "label": "Mutu II"
+    },
+    {
+      "kode": "mutu-3",
+      "label": "Mutu III"
+    }
+  ],
+  "varietas": [
+    {
+      "kode": "Balakrishnan 02",
+      "label": "Balakrishnan 02"
+    },
+    {
+      "kode": "MR 851",
+      "label": "MR 851"
+    },
+    {
+      "kode": "Gunung Gangsir 1",
+      "label": "Gunung Gangsir 1"
+    },
+    {
+      "kode": "Meteor YK",
+      "label": "Meteor YK"
+    },
+    {
+      "kode": "Lokal",
+      "label": "Lokal"
+    }
+  ],
+  "perawatan": []
+}

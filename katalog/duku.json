@@ -1,0 +1,54 @@
+{
+  "kode": "duku",
+  "nama": "Duku",
+  "versi": 1,
+  "satuan": [
+    "kg"
+  ],
+  "umur_berbuah_tahun": 8,
+  "gambar": "gambar/duku.jpg",
+  "kredit_gambar": "Foto: Tanoh Huma, CC BY-SA 4.0, Wikimedia Commons",
+  "bentuk_panen": [
+    {
+      "kode": "buah-segar",
+      "label": "Buah segar"
+    }
+  ],
+  "mutu": [
+    {
+      "kode": "grade-a",
+      "label": "Grade A"
+    },
+    {
+      "kode": "grade-b",
+      "label": "Grade B"
+    },
+    {
+      "kode": "grade-c",
+      "label": "Grade C"
+    },
+    {
+      "kode": "afkir",
+      "label": "Afkir"
+    }
+  ],
+  "varietas": [
+    {
+      "kode": "Duku Komering",
+      "label": "Duku Komering"
+    },
+    {
+      "kode": "Duku Condet",
+      "label": "Duku Condet"
+    },
+    {
+      "kode": "Langsat",
+      "label": "Langsat"
+    },
+    {
+      "kode": "Lokal",
+      "label": "Lokal"
+    }
+  ],
+  "perawatan": []
+}

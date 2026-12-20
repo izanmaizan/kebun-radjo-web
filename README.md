@@ -28,5 +28,35 @@ Aplikasi tidak perlu diperbarui.
 
 ## Kredit gambar
 
-- `sawit.jpg`: Cayambe, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), Wikimedia Commons
-- `jeruk.jpg`: Zeynel Cebeci, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), Wikimedia Commons
+Semua foto dari Wikimedia Commons, lisensi tertera. `kopi.jpg` milik aplikasi.
+
+- `alpukat.jpg`: Forest and Kim Starr, CC BY 3.0, Wikimedia Commons
+- `aren.jpg`: VoDeTan2 Dericks-Tan, CC BY-SA 3.0, Wikimedia Commons
+- `cengkeh.jpg`: Arie Basuki, CC BY-SA 4.0, Wikimedia Commons
+- `duku.jpg`: Tanoh Huma, CC BY-SA 4.0, Wikimedia Commons
+- `durian.jpg`: Sherwin Carlquist, CC BY 4.0, Wikimedia Commons
+- `gambir.jpg`: Si Gam, CC BY-SA 4.0, Wikimedia Commons
+- `jambu-biji.jpg`: FourVZS 2024, CC0, Wikimedia Commons
+- `jambu-mete.jpg`: Wilfredo Rodríguez (Wilfredor), CC0, Wikimedia Commons
+- `jeruk.jpg`: Zeynel Cebeci, CC BY-SA 3.0, Wikimedia Commons
+- `kakao.jpg`: Hanay, CC BY-SA 4.0, Wikimedia Commons
+- `karet.jpg`: Vyacheslav Argenberg, CC BY 4.0, Wikimedia Commons
+- `kayu-manis.jpg`: Luc Viatour, CC BY-SA 3.0, Wikimedia Commons
+- `kelapa.jpg`: Ivar Leidus, CC BY-SA 4.0, Wikimedia Commons
+- `kelengkeng.jpg`: Dinkun Chen, CC BY-SA 4.0, Wikimedia Commons
+- `kemiri.jpg`: Randal, CC0, Wikimedia Commons
+- `lada.jpg`: Didier Descouens, CC BY-SA 4.0, Wikimedia Commons
+- `mangga.jpg`: Ivar Leidus, CC BY-SA 4.0, Wikimedia Commons
+- `manggis.jpg`: Ong Jyh Seng, CC BY-SA 4.0, Wikimedia Commons
+- `markisa.jpg`: Steffen Bauer SaatPilot, CC BY 4.0, Wikimedia Commons
+- `nangka.jpg`: Suyash Dwivedi, CC BY-SA 4.0, Wikimedia Commons
+- `nilam.jpg`: Steffen Bauer SaatPilot, CC BY 4.0, Wikimedia Commons
+- `pala.jpg`: Fpalli, CC BY-SA 3.0, Wikimedia Commons
+- `pepaya.jpg`: David J. Stang, CC BY-SA 4.0, Wikimedia Commons
+- `pinang.jpg`: Banni Pulikottil, CC BY 2.5, Wikimedia Commons
+- `pisang.jpg`: Mike Finn, CC BY 2.0, Wikimedia Commons
+- `rambutan.jpg`: Carlos Valenzuela, CC BY-SA 4.0, Wikimedia Commons
+- `salak.jpg`: Crisco 1492, CC BY-SA 4.0, Wikimedia Commons
+- `sawit.jpg`: Cayambe, CC BY-SA 3.0, Wikimedia Commons
+- `teh.jpg`: Timothy A. Gonsalves, CC BY-SA 4.0, Wikimedia Commons
+- `vanili.jpg`: Sunil Elias, CC BY-SA 3.0, Wikimedia Commons

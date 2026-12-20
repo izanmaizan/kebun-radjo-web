@@ -1,0 +1,62 @@
+{
+  "kode": "manggis",
+  "nama": "Manggis",
+  "versi": 1,
+  "satuan": [
+    "kg"
+  ],
+  "umur_berbuah_tahun": 8,
+  "gambar": "gambar/manggis.jpg",
+  "kredit_gambar": "Foto: Ong Jyh Seng, CC BY-SA 4.0, Wikimedia Commons",
+  "bentuk_panen": [
+    {
+      "kode": "buah-segar",
+      "label": "Buah segar"
+    }
+  ],
+  "mutu": [
+    {
+      "kode": "super",
+      "label": "Super"
+    },
+    {
+      "kode": "mutu-1",
+      "label": "Mutu I"
+    },
+    {
+      "kode": "mutu-2",
+      "label": "Mutu II"
+    },
+    {
+      "kode": "afkir",
+      "label": "Afkir"
+    }
+  ],
+  "varietas": [
+    {
+      "kode": "Wanayasa",
+      "label": "Wanayasa"
+    },
+    {
+      "kode": "Kaligesing",
+      "label": "Kaligesing"
+    },
+    {
+      "kode": "Puspahiang",
+      "label": "Puspahiang"
+    },
+    {
+      "kode": "Saburai",
+      "label": "Saburai"
+    },
+    {
+      "kode": "Malinau",
+      "label": "Malinau"
+    },
+    {
+      "kode": "Lokal",
+      "label": "Lokal"
+    }
+  ],
+  "perawatan": []
+}

@@ -1,0 +1,63 @@
+{
+  "kode": "aren",
+  "nama": "Aren",
+  "versi": 1,
+  "satuan": [
+    "kg"
+  ],
+  "umur_berbuah_tahun": 8,
+  "gambar": "gambar/aren.jpg",
+  "kredit_gambar": "Foto: VoDeTan2 Dericks-Tan, CC BY-SA 3.0, Wikimedia Commons",
+  "bentuk_panen": [
+    {
+      "kode": "nira",
+      "label": "Nira"
+    },
+    {
+      "kode": "gula-cetak",
+      "label": "Gula aren cetak"
+    },
+    {
+      "kode": "gula-semut",
+      "label": "Gula semut"
+    },
+    {
+      "kode": "kolang-kaling",
+      "label": "Kolang-kaling"
+    },
+    {
+      "kode": "ijuk",
+      "label": "Ijuk"
+    }
+  ],
+  "mutu": [
+    {
+      "kode": "mutu-1",
+      "label": "Mutu I"
+    },
+    {
+      "kode": "mutu-2",
+      "label": "Mutu II"
+    }
+  ],
+  "varietas": [
+    {
+      "kode": "Dalam",
+      "label": "Dalam"
+    },
+    {
+      "kode": "Genjah",
+      "label": "Genjah"
+    },
+    {
+      "kode": "Lokal",
+      "label": "Lokal"
+    }
+  ],
+  "perawatan": [
+    {
+      "kode": "persiapan-sadap",
+      "label": "Persiapan sadap (pemukulan tandan)"
+    }
+  ]
+}

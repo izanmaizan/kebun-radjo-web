@@ -1,0 +1,72 @@
+{
+  "kode": "teh",
+  "nama": "Teh",
+  "versi": 1,
+  "satuan": [
+    "kg",
+    "ton"
+  ],
+  "umur_berbuah_tahun": 3,
+  "gambar": "gambar/teh.jpg",
+  "kredit_gambar": "Foto: Timothy A. Gonsalves, CC BY-SA 4.0, Wikimedia Commons",
+  "bentuk_panen": [
+    {
+      "kode": "pucuk-segar",
+      "label": "Pucuk segar"
+    },
+    {
+      "kode": "teh-kering",
+      "label": "Teh kering"
+    }
+  ],
+  "mutu": [
+    {
+      "kode": "halus",
+      "label": "Pucuk halus (P+1, P+2)"
+    },
+    {
+      "kode": "medium",
+      "label": "Pucuk medium (P+3)"
+    },
+    {
+      "kode": "kasar",
+      "label": "Pucuk kasar"
+    }
+  ],
+  "varietas": [
+    {
+      "kode": "GMB 7",
+      "label": "GMB 7"
+    },
+    {
+      "kode": "GMB 9",
+      "label": "GMB 9"
+    },
+    {
+      "kode": "GMB 11",
+      "label": "GMB 11"
+    },
+    {
+      "kode": "TRI 2025",
+      "label": "TRI 2025"
+    },
+    {
+      "kode": "Assamica lokal",
+      "label": "Assamica lokal"
+    },
+    {
+      "kode": "Sinensis lokal",
+      "label": "Sinensis lokal"
+    }
+  ],
+  "perawatan": [
+    {
+      "kode": "jendangan",
+      "label": "Pemetikan jendangan"
+    },
+    {
+      "kode": "pangkas-produksi",
+      "label": "Pangkasan produksi"
+    }
+  ]
+}

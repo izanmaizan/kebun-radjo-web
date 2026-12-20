@@ -1,7 +1,7 @@
 {
   "kode": "sawit",
   "nama": "Sawit",
-  "versi": 2,
+  "versi": 3,
   "satuan": [
     "ton",
     "kg"
@@ -45,6 +45,30 @@
     {
       "kode": "Dura",
       "label": "Dura"
+    },
+    {
+      "kode": "DxP PPKS 540",
+      "label": "DxP PPKS 540"
+    },
+    {
+      "kode": "DxP Simalungun",
+      "label": "DxP Simalungun"
+    },
+    {
+      "kode": "DxP Langkat",
+      "label": "DxP Langkat"
+    },
+    {
+      "kode": "DxP Sriwijaya",
+      "label": "DxP Sriwijaya"
+    },
+    {
+      "kode": "DxP Socfindo",
+      "label": "DxP Socfindo"
+    },
+    {
+      "kode": "DxP Topaz",
+      "label": "DxP Topaz"
     }
   ],
   "perawatan": [
