@@ -1,0 +1,68 @@
+{
+  "kode": "sawit",
+  "nama": "Sawit",
+  "versi": 1,
+  "satuan": [
+    "ton",
+    "kg"
+  ],
+  "umur_berbuah_tahun": 3,
+  "gambar": "gambar/sawit.jpg",
+  "kredit_gambar": "Foto: Cayambe, CC BY-SA 3.0, Wikimedia Commons",
+  "bentuk_panen": [
+    {
+      "kode": "tbs",
+      "label": "TBS"
+    },
+    {
+      "kode": "brondolan",
+      "label": "Brondolan"
+    }
+  ],
+  "mutu": [
+    {
+      "kode": "mentah",
+      "label": "Mentah"
+    },
+    {
+      "kode": "matang",
+      "label": "Matang"
+    },
+    {
+      "kode": "lewat-matang",
+      "label": "Lewat matang"
+    },
+    {
+      "kode": "busuk",
+      "label": "Busuk"
+    }
+  ],
+  "varietas": [
+    {
+      "kode": "Tenera (DxP)",
+      "label": "Tenera (DxP)"
+    },
+    {
+      "kode": "Dura",
+      "label": "Dura"
+    }
+  ],
+  "perawatan": [
+    {
+      "kode": "piringan",
+      "label": "Bersih piringan"
+    },
+    {
+      "kode": "tunas-pelepah",
+      "label": "Tunas pelepah"
+    },
+    {
+      "kode": "kastrasi",
+      "label": "Kastrasi"
+    },
+    {
+      "kode": "sensus-pokok",
+      "label": "Sensus pokok"
+    }
+  ]
+}

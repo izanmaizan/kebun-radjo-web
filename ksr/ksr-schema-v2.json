@@ -1,0 +1,500 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kebun-radjo.vercel.app/ksr/ksr-schema-v2.json",
+  "title": "Berkas Kebun Radjo (.ksr) versi 2",
+  "type": "object",
+  "required": [
+    "format",
+    "version",
+    "exported_at",
+    "exported_by",
+    "scope",
+    "katalog",
+    "counts",
+    "kebun",
+    "pohon",
+    "jadwal",
+    "perawatan",
+    "panen",
+    "foto"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "format": {
+      "const": "kebun-solok-radjo"
+    },
+    "version": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 2
+    },
+    "exported_at": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$"
+    },
+    "exported_by": {
+      "type": "object",
+      "required": [
+        "device_id",
+        "farmer_name"
+      ],
+      "properties": {
+        "device_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "farmer_name": {
+          "type": "string"
+        }
+      }
+    },
+    "scope": {
+      "enum": [
+        "farm",
+        "all"
+      ]
+    },
+    "katalog": {
+      "type": "object",
+      "description": "Versi katalog tiap komoditas yang dirujuk berkas, mis. {\"kopi\": 1}",
+      "additionalProperties": {
+        "type": "integer",
+        "minimum": 0
+      }
+    },
+    "counts": {
+      "type": "object",
+      "required": [
+        "kebun",
+        "pohon",
+        "jadwal",
+        "perawatan",
+        "panen"
+      ],
+      "additionalProperties": {
+        "type": "integer",
+        "minimum": 0
+      }
+    },
+    "kebun": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/kebun"
+      }
+    },
+    "pohon": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/pohon"
+      }
+    },
+    "jadwal": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/jadwal"
+      }
+    },
+    "perawatan": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/perawatan"
+      }
+    },
+    "panen": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/panen"
+      }
+    },
+    "foto": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^data:image/jpeg;base64,"
+      }
+    }
+  },
+  "$defs": {
+    "waktu": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$"
+    },
+    "waktuAtauNull": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$"
+    },
+    "tanggal": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "tanggalAtauNull": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "dasar": {
+      "type": "object",
+      "required": [
+        "id",
+        "created_at",
+        "updated_at",
+        "deleted_at"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "created_at": {
+          "$ref": "#/$defs/waktu"
+        },
+        "updated_at": {
+          "$ref": "#/$defs/waktu"
+        },
+        "deleted_at": {
+          "$ref": "#/$defs/waktuAtauNull"
+        }
+      }
+    },
+    "kebun": {
+      "type": "object",
+      "allOf": [
+        {
+          "$ref": "#/$defs/dasar"
+        }
+      ],
+      "required": [
+        "nama"
+      ],
+      "properties": {
+        "nama": {
+          "type": "string",
+          "minLength": 1
+        },
+        "pemilik": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "dusun": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "ketinggian_m": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "luas_ha": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "luas_manual": {
+          "type": "integer",
+          "enum": [
+            0,
+            1
+          ]
+        },
+        "varietas": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "batas": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "titik_lat": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": -90,
+          "maximum": 90
+        },
+        "titik_lon": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": -180,
+          "maximum": 180
+        },
+        "catatan": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "komoditas": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Kode komoditas utama dari katalog"
+        },
+        "komoditas_sela": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Larik JSON kode komoditas sela"
+        }
+      }
+    },
+    "pohon": {
+      "type": "object",
+      "allOf": [
+        {
+          "$ref": "#/$defs/dasar"
+        }
+      ],
+      "required": [
+        "kebun_id",
+        "kode"
+      ],
+      "properties": {
+        "kebun_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "kode": {
+          "type": "string",
+          "minLength": 1
+        },
+        "varietas": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "tgl_tanam": {
+          "$ref": "#/$defs/tanggalAtauNull"
+        },
+        "naungan": {
+          "type": "integer",
+          "enum": [
+            0,
+            1,
+            2
+          ]
+        },
+        "lat": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": -90,
+          "maximum": 90
+        },
+        "lon": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": -180,
+          "maximum": 180
+        },
+        "foto_kecil": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "status": {
+          "type": "string",
+          "minLength": 1
+        },
+        "catatan": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "komoditas": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "null = komoditas utama kebun"
+        }
+      }
+    },
+    "jadwal": {
+      "type": "object",
+      "allOf": [
+        {
+          "$ref": "#/$defs/dasar"
+        }
+      ],
+      "required": [
+        "kebun_id",
+        "jenis",
+        "interval_hari",
+        "tgl_mulai",
+        "jatuh_tempo"
+      ],
+      "properties": {
+        "kebun_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "jenis": {
+          "enum": [
+            "pemupukan",
+            "pemangkasan",
+            "penyemprotan",
+            "penyiangan",
+            "lainnya"
+          ]
+        },
+        "judul": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "interval_hari": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "tgl_mulai": {
+          "$ref": "#/$defs/tanggal"
+        },
+        "jatuh_tempo": {
+          "$ref": "#/$defs/tanggal"
+        },
+        "aktif": {
+          "type": "integer",
+          "enum": [
+            0,
+            1
+          ]
+        },
+        "catatan": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "perawatan": {
+      "type": "object",
+      "allOf": [
+        {
+          "$ref": "#/$defs/dasar"
+        }
+      ],
+      "required": [
+        "kebun_id",
+        "jenis",
+        "tgl_kerja"
+      ],
+      "properties": {
+        "kebun_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "jadwal_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "jenis": {
+          "type": "string",
+          "minLength": 1
+        },
+        "tgl_kerja": {
+          "$ref": "#/$defs/tanggal"
+        },
+        "bahan": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "jumlah": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "satuan": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "catatan": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "panen": {
+      "type": "object",
+      "allOf": [
+        {
+          "$ref": "#/$defs/dasar"
+        }
+      ],
+      "required": [
+        "kebun_id",
+        "tgl_panen",
+        "berat_kg",
+        "bentuk"
+      ],
+      "properties": {
+        "kebun_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "tgl_panen": {
+          "$ref": "#/$defs/tanggal"
+        },
+        "berat_kg": {
+          "type": "number",
+          "minimum": 0
+        },
+        "bentuk": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Kode bentuk panen dari katalog komoditas"
+        },
+        "mutu": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "catatan": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "komoditas": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  }
+}

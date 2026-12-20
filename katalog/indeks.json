@@ -1,0 +1,22 @@
+{
+  "komoditas": [
+    {
+      "kode": "kopi",
+      "nama": "Kopi",
+      "versi": 1,
+      "ukuran_byte": 58306
+    },
+    {
+      "kode": "jeruk",
+      "nama": "Jeruk",
+      "versi": 1,
+      "ukuran_byte": 166332
+    },
+    {
+      "kode": "sawit",
+      "nama": "Sawit",
+      "versi": 1,
+      "ukuran_byte": 279669
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "kode": "kopi",
+  "nama": "Kopi",
+  "versi": 1,
+  "satuan": [
+    "kg"
+  ],
+  "umur_berbuah_tahun": 3,
+  "gambar": "gambar/kopi.jpg",
+  "kredit_gambar": null,
+  "bentuk_panen": [
+    {
+      "kode": "cherry",
+      "label": "Cherry"
+    },
+    {
+      "kode": "gabah",
+      "label": "Gabah"
+    },
+    {
+      "kode": "greenbean",
+      "label": "Green bean"
+    }
+  ],
+  "mutu": [
+    {
+      "kode": "petik merah",
+      "label": "Petik merah"
+    },
+    {
+      "kode": "campuran",
+      "label": "Campuran"
+    },
+    {
+      "kode": "asalan",
+      "label": "Asalan"
+    }
+  ],
+  "varietas": [
+    {
+      "kode": "Sigarar Utang",
+      "label": "Sigarar Utang"
+    },
+    {
+      "kode": "Andungsari",
+      "label": "Andungsari"
+    },
+    {
+      "kode": "Lini S 795",
+      "label": "Lini S 795"
+    },
+    {
+      "kode": "Gayo 1",
+      "label": "Gayo 1"
+    },
+    {
+      "kode": "Gayo 2",
+      "label": "Gayo 2"
+    },
+    {
+      "kode": "Kartika 1",
+      "label": "Kartika 1"
+    },
+    {
+      "kode": "Robusta",
+      "label": "Robusta"
+    }
+  ],
+  "perawatan": [
+    {
+      "kode": "wiwil",
+      "label": "Wiwil (buang tunas air)"
+    }
+  ]
+}

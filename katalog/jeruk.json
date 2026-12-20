@@ -1,0 +1,67 @@
+{
+  "kode": "jeruk",
+  "nama": "Jeruk",
+  "versi": 1,
+  "satuan": [
+    "kg"
+  ],
+  "umur_berbuah_tahun": 3,
+  "gambar": "gambar/jeruk.jpg",
+  "kredit_gambar": "Foto: Zeynel Cebeci, CC BY-SA 3.0, Wikimedia Commons",
+  "bentuk_panen": [
+    {
+      "kode": "buah-segar",
+      "label": "Buah segar"
+    }
+  ],
+  "mutu": [
+    {
+      "kode": "grade-a",
+      "label": "Grade A"
+    },
+    {
+      "kode": "grade-b",
+      "label": "Grade B"
+    },
+    {
+      "kode": "grade-c",
+      "label": "Grade C"
+    },
+    {
+      "kode": "afkir",
+      "label": "Afkir"
+    }
+  ],
+  "varietas": [
+    {
+      "kode": "Siam Gunung Omeh",
+      "label": "Siam Gunung Omeh"
+    },
+    {
+      "kode": "Siam Madu",
+      "label": "Siam Madu"
+    },
+    {
+      "kode": "Keprok",
+      "label": "Keprok"
+    },
+    {
+      "kode": "Pamelo",
+      "label": "Pamelo"
+    },
+    {
+      "kode": "Nipis",
+      "label": "Nipis"
+    }
+  ],
+  "perawatan": [
+    {
+      "kode": "penjarangan-buah",
+      "label": "Penjarangan buah"
+    },
+    {
+      "kode": "pembungkusan-buah",
+      "label": "Pembungkusan buah"
+    }
+  ]
+}
