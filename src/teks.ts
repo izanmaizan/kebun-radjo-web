@@ -1,7 +1,7 @@
 export const SITUS = 'https://kebun-radjo.vercel.app';
 export const PLAY = 'https://play.google.com/store/apps/details?id=com.solokradjo.kebun';
 export const APK = 'https://github.com/izanmaizan/kebun-radjo-web/releases/latest/download/kebun-radjo.apk';
-export const APK_VERSI = '1.1.1';
+export const APK_VERSI = '1.1.2';
 export const MASUKAN = 'https://github.com/izanmaizan/kebun-radjo-web/issues';
 export const DIPERBARUI = '2026-12-21';
 
