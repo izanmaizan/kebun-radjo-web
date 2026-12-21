@@ -1,6 +1,6 @@
 # Kebun Radjo: data publik
 
-Situs ini (https://kebun-radjo.vercel.app) melayani data yang diunduh aplikasi Android **Kebun Radjo**:
+Situs ini (https://kebun-radjo.vercel.app) adalah halaman perkenalan aplikasi Android **Kebun Radjo** (Astro, dua bahasa: `/` Indonesia, `/en` Inggris) sekaligus melayani data yang diunduh aplikasi. Data ada di `public/` dan disalin apa adanya:
 
 | Jalur | Isi |
 |---|---|
@@ -12,9 +12,17 @@ Situs ini (https://kebun-radjo.vercel.app) melayani data yang diunduh aplikasi A
 
 Setiap push ke `main` langsung terbit lewat Vercel.
 
+```bash
+npm install
+npm run dev     # http://localhost:4321
+npm run build   # hasil di dist/
+```
+
+Teks halaman ada di `src/teks.ts` (kedua bahasa berdampingan). Jalur `/privasi`, `/katalog/*`, `/peta/*`, dan `/ksr/*` dipakai aplikasi dan Play Console: jangan diubah.
+
 ## Memperbarui katalog
 
-1. Ubah `katalog/<kode>.json`, lalu **naikkan `versi`**. Aplikasi hanya mengunduh ulang bila versinya naik.
+1. Ubah `public/katalog/<kode>.json`, lalu **naikkan `versi`**. Aplikasi hanya mengunduh ulang bila versinya naik.
 2. Jangan mengubah `kode` yang sudah dipakai: data petani menyimpan kode, bukan label. Mengganti `label` aman.
 3. Jalankan `python3 buat-indeks.py`, lalu commit dan push.
 
@@ -22,8 +30,8 @@ Petani mendapat pembaruan lewat **Pengaturan → Katalog komoditas → Periksa p
 
 ## Menambah komoditas
 
-Salin salah satu `katalog/*.json`, ganti `kode` (huruf kecil, tanpa spasi), isi daftarnya, taruh gambarnya di
-`katalog/gambar/<kode>.jpg` (lebar sekitar 960 px, di bawah 300 KB), lalu jalankan `python3 buat-indeks.py`.
+Salin salah satu `public/katalog/*.json`, ganti `kode` (huruf kecil, tanpa spasi), isi daftarnya, taruh gambarnya di
+`public/katalog/gambar/<kode>.jpg` (lebar sekitar 960 px, di bawah 300 KB), lalu jalankan `python3 buat-indeks.py`.
 Aplikasi tidak perlu diperbarui.
 
 ## Kredit gambar

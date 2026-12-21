@@ -1,7 +1,7 @@
 """Tulis ulang katalog/indeks.json dari katalog/*.json. Jalankan setiap kali isi katalog berubah."""
 import json, os, pathlib
 
-dir = pathlib.Path(__file__).parent / "katalog"
+dir = pathlib.Path(__file__).parent / "public" / "katalog"
 daftar = []
 for berkas in sorted(dir.glob("*.json")):
     if berkas.name == "indeks.json":

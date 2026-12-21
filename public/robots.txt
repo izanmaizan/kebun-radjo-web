@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kebun-radjo.vercel.app/sitemap-index.xml

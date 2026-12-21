@@ -1,0 +1,23 @@
+# Kebun Radjo
+
+> Kebun Radjo is a free, offline Android app for smallholder farmers to record perennial crop farms: GPS field boundaries and area, per-tree records with photos, maintenance schedules with reminders, and harvest logs. No account, no ads, no server; data stays on the phone and is shared as a .ksr file over WhatsApp. Available in Indonesian and English. Built for members of the KSU Solok Radjo cooperative in Alahan Panjang, Solok, West Sumatra, Indonesia.
+
+Key facts:
+- Platform: Android 7.0 and later. No iPhone version.
+- Price: free, no ads, no subscription, no in-app purchases.
+- Package: com.solokradjo.kebun (Google Play, currently in closed testing).
+- Works fully offline. Internet is only used to download satellite maps, crop catalogs, and to fill in elevation.
+- GPS boundary recording rejects points with accuracy worse than 20 m; area is shown in hectares.
+- 31 crops: coffee (built in), avocado, sugar palm, clove, duku, durian, gambier, guava, cashew, citrus, cocoa, rubber, cinnamon, coconut, longan, candlenut, pepper, mango, mangosteen, passion fruit, jackfruit, patchouli, nutmeg, papaya, areca nut, banana, rambutan, salak, oil palm, tea, vanilla. A farm has one main crop and optional intercrops.
+- Sharing: one .ksr file (JSON) with farms, trees, photos, maintenance, harvests; importing merges records, newest wins.
+- Not an EUDR certification tool, though it stores farm boundaries as coordinate polygons.
+
+## Pages
+- [Home (Indonesian)](https://kebun-radjo.vercel.app/): features, crops, how it works, FAQ
+- [Home (English)](https://kebun-radjo.vercel.app/en): same content in English
+- [Comparison with alternatives](https://kebun-radjo.vercel.app/en/alternatives): vs GPS area apps, survey apps, traceability platforms, notebooks
+- [Privacy policy](https://kebun-radjo.vercel.app/en/privacy)
+
+## Data
+- [Crop catalog index](https://kebun-radjo.vercel.app/katalog/indeks.json)
+- [.ksr file schema v2](https://kebun-radjo.vercel.app/ksr/ksr-schema-v2.json)

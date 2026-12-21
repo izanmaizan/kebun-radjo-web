@@ -1,0 +1,169 @@
+---
+import Dasar from '../layouts/Dasar.astro';
+import { SITUS, PLAY, DIPERBARUI, teks, type Bahasa } from '../teks';
+
+interface Props { bahasa: Bahasa }
+const { bahasa } = Astro.props;
+const t = teks[bahasa];
+
+// Hanya fakta yang bisa dicek di halaman resmi tiap produk (ditelusuri Desember 2026).
+const isi = {
+  id: {
+    judul: 'Alternatif Aplikasi Catatan Kebun dan Ukur Lahan untuk Petani (2026)',
+    h1: 'Kebun Radjo dibandingkan aplikasi pertanian lain',
+    deskripsi: 'Perbandingan jujur Kebun Radjo dengan aplikasi ukur luas lahan GPS, aplikasi survei lapangan, dan platform ketertelusuran kebun seperti KoltiTrace, Plotra, dan TerraTrac. Mana yang cocok untuk petani dan koperasi?',
+    pembuka: 'Ada banyak cara mencatat kebun: buku tulis, aplikasi GPS untuk mengukur luas lahan, aplikasi survei, sampai platform ketertelusuran milik perusahaan. Halaman ini membantu Anda memilih. Kami juga menulis kapan aplikasi lain lebih cocok daripada Kebun Radjo.',
+    ringkas: 'Ringkasnya: pilih Kebun Radjo bila Anda petani atau koperasi kecil yang ingin mencatat batas lahan, pohon, perawatan, dan panen di HP Android tanpa internet, tanpa akun, dan tanpa biaya.',
+    kelompok: [
+      {
+        h: 'Aplikasi GPS dan ukur luas lahan',
+        contoh: 'Contoh: SW Maps, Avenza Maps, Mappt, dan aplikasi pengukur luas lahan di Google Play.',
+        p: 'Aplikasi jenis ini kuat untuk memetakan titik, garis, dan poligon di lapangan, dan banyak yang bisa dipakai luring. Namun aplikasi ini tidak dibuat untuk mencatat pohon, jadwal pupuk, atau hasil panen, jadwal pengingat juga tidak ada.',
+        pilih: 'Pilih ini bila yang Anda butuhkan hanya peta atau data GIS untuk diolah lebih lanjut di komputer.',
+      },
+      {
+        h: 'Aplikasi survei lapangan',
+        contoh: 'Contoh: Open Foris Ground (FAO), SurveyCTO, KoboToolbox.',
+        p: 'Dipakai lembaga dan peneliti untuk mendata banyak kebun dengan formulir yang dirancang sendiri, termasuk batas lahan secara luring. FAO mencatat sebuah koperasi kopi di Kenya memetakan lebih dari 1.600 kebun dengan Open Foris Ground. Formulirnya harus dibuat dan dikelola oleh tim, dan datanya biasanya dikumpulkan ke server.',
+        pilih: 'Pilih ini bila Anda lembaga dengan tim data yang membutuhkan formulir khusus.',
+      },
+      {
+        h: 'Platform ketertelusuran dan kepatuhan EUDR',
+        contoh: 'Contoh: KoltiTrace (Koltiva), Plotra, TerraTrac (TechnoServe).',
+        p: 'Dibuat untuk rantai pasok kopi, kakao, dan sawit: pemetaan kebun, verifikasi legalitas, pemantauan deforestasi, dan dokumen uji tuntas EUDR. Plotra misalnya memetakan kebun dengan GPS dan mencatat setoran ke koperasi, lalu menyinkronkan data saat kembali online. Platform ini umumnya dijalankan oleh perusahaan atau program, dengan akun dan server.',
+        pilih: 'Pilih ini bila pembeli atau eksportir Anda mewajibkan sistem ketertelusuran tertentu.',
+      },
+      {
+        h: 'Buku catatan dan spreadsheet',
+        contoh: 'Buku tulis, Excel, atau Google Sheets.',
+        p: 'Murah dan akrab, tetapi tidak bisa mengukur luas lahan, mudah rusak atau hilang, dan sulit dijumlahkan saat musim panen.',
+        pilih: 'Tetap berguna sebagai cadangan atau untuk pembukuan keuangan.',
+      },
+    ],
+    kapan: {
+      h: 'Kapan Kebun Radjo bukan pilihan terbaik',
+      daftar: [
+        'Anda memakai iPhone. Kebun Radjo baru tersedia di Android.',
+        'Anda butuh dasbor web untuk ribuan petani yang tersinkron otomatis. Kebun Radjo berbagi data lewat berkas, bukan server.',
+        'Anda butuh dokumen uji tuntas EUDR yang siap diserahkan. Kebun Radjo menyimpan poligon kebun, tetapi bukan alat sertifikasi.',
+        'Anda butuh pembukuan keuangan atau penjualan. Kebun Radjo fokus pada kebun, pohon, perawatan, dan panen.',
+      ],
+    },
+    sumber: 'Sumber',
+    cta: 'Coba Kebun Radjo',
+    tanggal: 'Ditelusuri pada',
+  },
+  en: {
+    judul: 'Farm Record and Field Measurement App Alternatives for Farmers (2026)',
+    h1: 'Kebun Radjo compared with other farming apps',
+    deskripsi: 'An honest comparison of Kebun Radjo with GPS field area apps, field survey apps, and farm traceability platforms such as KoltiTrace, Plotra, and TerraTrac. Which one fits farmers and cooperatives?',
+    pembuka: 'There are many ways to keep farm records: notebooks, GPS apps that measure field area, survey apps, and enterprise traceability platforms. This page helps you choose. We also say when another app is a better fit than Kebun Radjo.',
+    ringkas: 'In short: choose Kebun Radjo if you are a farmer or small cooperative that wants to record field boundaries, trees, maintenance, and harvests on an Android phone, offline, with no account and no cost.',
+    kelompok: [
+      {
+        h: 'GPS and field area apps',
+        contoh: 'Examples: SW Maps, Avenza Maps, Mappt, and field area measure apps on Google Play.',
+        p: 'These apps are strong at mapping points, lines, and polygons in the field, and many work offline. They are not built to record trees, fertilizing schedules, or harvests, and they have no reminders.',
+        pilih: 'Choose these if you only need maps or GIS data to process further on a computer.',
+      },
+      {
+        h: 'Field survey apps',
+        contoh: 'Examples: Open Foris Ground (FAO), SurveyCTO, KoboToolbox.',
+        p: 'Used by organizations and researchers to survey many farms with custom forms, including offline boundaries. FAO reports a Kenyan coffee cooperative mapped more than 1,600 plots with Open Foris Ground. Forms must be built and maintained by a team, and data is usually collected to a server.',
+        pilih: 'Choose these if you are an organization with a data team that needs custom forms.',
+      },
+      {
+        h: 'Traceability and EUDR compliance platforms',
+        contoh: 'Examples: KoltiTrace (Koltiva), Plotra, TerraTrac (TechnoServe).',
+        p: 'Built for coffee, cocoa, and palm oil supply chains: farm mapping, legality checks, deforestation monitoring, and EUDR due diligence. Plotra, for instance, maps farms with GPS and tracks deliveries to the cooperative, syncing data once back online. These platforms are usually run by a company or program, with accounts and servers.',
+        pilih: 'Choose these if your buyer or exporter requires a specific traceability system.',
+      },
+      {
+        h: 'Notebooks and spreadsheets',
+        contoh: 'Paper notebooks, Excel, or Google Sheets.',
+        p: 'Cheap and familiar, but they cannot measure field area, are easily damaged or lost, and are hard to total at harvest time.',
+        pilih: 'Still useful as a backup or for bookkeeping.',
+      },
+    ],
+    kapan: {
+      h: 'When Kebun Radjo is not the best choice',
+      daftar: [
+        'You use an iPhone. Kebun Radjo is Android only for now.',
+        'You need a web dashboard for thousands of farmers with automatic sync. Kebun Radjo shares data through files, not a server.',
+        'You need submission-ready EUDR due diligence documents. Kebun Radjo stores farm polygons but is not a certification tool.',
+        'You need financial or sales bookkeeping. Kebun Radjo focuses on farms, trees, maintenance, and harvests.',
+      ],
+    },
+    sumber: 'Sources',
+    cta: 'Try Kebun Radjo',
+    tanggal: 'Researched on',
+  },
+}[bahasa];
+
+const sumber = [
+  ['FAO: Coffee with coordinates', 'https://www.fao.org/newsroom/story/coffee-with-coordinates/en'],
+  ['Plotra (Google Play)', 'https://play.google.com/store/apps/details?id=plotra.app'],
+  ['TechnoServe: TerraTrac', 'https://technoserve.org/tns-labs/terratrac-eudr-compliance'],
+  ['Koltiva: EUDR coffee supply chains', 'https://www.koltiva.com/post/deforestation-free-coffee-supply-chains-adena-coffee-koltiva-eudr-compliance-transparency'],
+  ['Mappt (Google Play)', 'https://play.google.com/store/apps/details?id=au.com.mappt'],
+];
+
+const jsonld = [
+  {
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Kebun Radjo', item: SITUS + t.jalur.beranda },
+      { '@type': 'ListItem', position: 2, name: t.nav.alternatif, item: SITUS + t.jalur.alternatif },
+    ],
+  },
+  {
+    '@type': 'Article',
+    headline: isi.h1,
+    description: isi.deskripsi,
+    inLanguage: t.lang,
+    dateModified: DIPERBARUI,
+    datePublished: DIPERBARUI,
+    author: { '@id': `${SITUS}/#organisasi` },
+    publisher: { '@id': `${SITUS}/#organisasi` },
+    image: SITUS + t.og,
+    about: { '@id': `${SITUS}/#aplikasi` },
+  },
+];
+---
+<Dasar bahasa={bahasa} judul={isi.judul} deskripsi={isi.deskripsi} jalur={{ id: '/alternatif', en: '/en/alternatives' }} jsonld={jsonld}>
+  <section class="wadah artikel">
+    <nav class="remah" aria-label="Breadcrumb"><ol><li><a href={t.jalur.beranda}>Kebun Radjo</a></li><li aria-current="page">{t.nav.alternatif}</li></ol></nav>
+    <h1>{isi.h1}</h1>
+    <p>{isi.pembuka}</p>
+    <p><strong>{isi.ringkas}</strong></p>
+
+    <div class="tabel-gulir">
+      <table>
+        <thead><tr>{t.banding.kolom.map((k, n) => n === 0 ? <td></td> : <th scope="col">{k}</th>)}</tr></thead>
+        <tbody>
+          {t.banding.baris.map(([nama, ...nilai]) => (
+            <tr><th scope="row">{nama}</th>{nilai.map((v) => <td class={v}>{t.banding.label[v as 'ya']}</td>)}</tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+
+    {isi.kelompok.map((k) => (
+      <>
+        <h2>{k.h}</h2>
+        <p><em>{k.contoh}</em></p>
+        <p>{k.p}</p>
+        <p>{k.pilih}</p>
+      </>
+    ))}
+
+    <h2>{isi.kapan.h}</h2>
+    <ul>{isi.kapan.daftar.map((d) => <li>{d}</li>)}</ul>
+
+    <p><a class="tombol" href={PLAY} rel="noopener">{isi.cta}</a></p>
+
+    <h2>{isi.sumber}</h2>
+    <p class="kecil-teks">{isi.tanggal} <time datetime={DIPERBARUI}>{DIPERBARUI}</time>. {bahasa === 'id' ? 'Nama produk adalah milik pemiliknya masing-masing.' : 'Product names belong to their respective owners.'}</p>
+    <ul>{sumber.map(([n, u]) => <li><a href={u} rel="noopener nofollow">{n}</a></li>)}</ul>
+  </section>
+</Dasar>

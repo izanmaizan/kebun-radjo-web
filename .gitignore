@@ -1,7 +1,6 @@
 node_modules/
-.next/
-out/
-build/
+dist/
+.astro/
 *.log
 .DS_Store
 .vercel

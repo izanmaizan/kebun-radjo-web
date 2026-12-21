@@ -1,0 +1,124 @@
+---
+import { SITUS, PLAY, MASUKAN, DIPERBARUI, teks, type Bahasa } from '../teks';
+import '../gaya.css';
+
+interface Props {
+  bahasa: Bahasa;
+  judul: string;
+  deskripsi: string;
+  /** Jalur halaman ini dan pasangannya di bahasa lain, untuk canonical dan hreflang. */
+  jalur: { id: string; en: string };
+  jsonld?: object[];
+}
+const { bahasa, judul, deskripsi, jalur, jsonld = [] } = Astro.props;
+const t = teks[bahasa];
+const lain: Bahasa = bahasa === 'id' ? 'en' : 'id';
+const url = (p: string) => SITUS + p;
+const kanonik = url(jalur[bahasa]);
+const b = t.jalur.beranda === '/' ? '' : t.jalur.beranda;
+const tautanNav: [string, string, string | undefined][] = [
+  [`${b}/#fitur`, t.nav.fitur, undefined],
+  [`${b}/#komoditas`, t.nav.komoditas, undefined],
+  [`${b}/#cara`, t.nav.cara, undefined],
+  [`${b}/#faq`, t.nav.faq, undefined],
+  [t.jalur.alternatif, t.nav.alternatif, undefined],
+  [jalur[lain], t.nav.bahasa, lain],
+];
+
+const organisasi = {
+  '@type': 'Organization',
+  '@id': `${SITUS}/#organisasi`,
+  name: 'Kebun Radjo',
+  url: SITUS,
+  logo: `${SITUS}/ikon-512.png`,
+  sameAs: ['https://github.com/izanmaizan/kebun-radjo-web'],
+};
+const grafik = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    organisasi,
+    { '@type': 'WebSite', '@id': `${SITUS}/#situs`, url: SITUS, name: 'Kebun Radjo', inLanguage: ['id-ID', 'en'], publisher: { '@id': `${SITUS}/#organisasi` } },
+    { '@type': 'WebPage', '@id': `${kanonik}#halaman`, url: kanonik, name: judul, description: deskripsi, inLanguage: t.lang, dateModified: DIPERBARUI, isPartOf: { '@id': `${SITUS}/#situs` } },
+    ...jsonld,
+  ],
+};
+---
+<!doctype html>
+<html lang={bahasa}>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{judul}</title>
+  <meta name="description" content={deskripsi} />
+  <link rel="canonical" href={kanonik} />
+  <link rel="alternate" hreflang="id" href={url(jalur.id)} />
+  <link rel="alternate" hreflang="en" href={url(jalur.en)} />
+  <link rel="alternate" hreflang="x-default" href={url(jalur.id)} />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="theme-color" content="#12302A" />
+  <meta name="google-play-app" content="app-id=com.solokradjo.kebun" />
+  <link rel="icon" href="/favicon.png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="sitemap" href="/sitemap-index.xml" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Kebun Radjo" />
+  <meta property="og:title" content={judul} />
+  <meta property="og:description" content={deskripsi} />
+  <meta property="og:url" content={kanonik} />
+  <meta property="og:image" content={url(t.og)} />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content={bahasa === 'id' ? 'id_ID' : 'en_US'} />
+  <meta property="og:locale:alternate" content={bahasa === 'id' ? 'en_US' : 'id_ID'} />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content={judul} />
+  <meta name="twitter:description" content={deskripsi} />
+  <meta name="twitter:image" content={url(t.og)} />
+  <slot name="head" />
+  <script type="application/ld+json" set:html={JSON.stringify(grafik)} />
+</head>
+<body>
+  <a class="lewati" href="#isi">{bahasa === 'id' ? 'Lewati ke isi' : 'Skip to content'}</a>
+  <header class="kepala">
+    <div class="wadah kepala-isi">
+      <a class="merek" href={t.jalur.beranda}>
+        <img src="/img/logo.webp" alt="" width="40" height="40" />
+        <span>Kebun Radjo</span>
+      </a>
+      <nav class="nav-lebar" aria-label={t.nav.menu}>
+        {tautanNav.map(([h, l, bh]) => <a href={h} hreflang={bh} lang={bh}>{l}</a>)}
+      </nav>
+      <details class="menu">
+        <summary>{t.nav.menu}</summary>
+        <nav aria-label={t.nav.menu}>
+          {tautanNav.map(([h, l, bh]) => <a href={h} hreflang={bh} lang={bh}>{l}</a>)}
+        </nav>
+      </details>
+      <a class="tombol kecil" href={PLAY} rel="noopener">{t.nav.unduh}</a>
+    </div>
+  </header>
+  <main id="isi">
+    <slot />
+  </main>
+  <footer class="kaki">
+    <div class="wadah kaki-isi">
+      <div>
+        <a class="merek" href={t.jalur.beranda}>
+          <img src="/img/logo.webp" alt="" width="40" height="40" loading="lazy" />
+          <span>Kebun Radjo</span>
+        </a>
+        <p>{t.kaki.tagline}</p>
+      </div>
+      <nav aria-label="Footer">
+        <a href={t.jalur.privasi}>{t.kaki.privasi}</a>
+        <a href={t.jalur.alternatif}>{t.nav.alternatif}</a>
+        <a href={MASUKAN} rel="noopener">{t.kaki.masukan}</a>
+        <a href="/katalog/indeks.json">{t.kaki.data}</a>
+        <a href={jalur[lain]} hreflang={lain} lang={lain}>{t.nav.bahasa}</a>
+      </nav>
+      <p class="kecil-teks">© 2026 {t.kaki.hak} · {t.kaki.diperbarui} <time datetime={DIPERBARUI}>{new Date(DIPERBARUI).toLocaleDateString(t.lang, { day: 'numeric', month: 'long', year: 'numeric' })}</time></p>
+    </div>
+  </footer>
+</body>
+</html>
