@@ -1,11 +1,13 @@
 # Kebun Radjo
 
-> Kebun Radjo is a free, offline Android app for smallholder farmers to record perennial crop farms: GPS field boundaries and area, per-tree records with photos, maintenance schedules with reminders, and harvest logs. No account, no ads, no server; data stays on the phone and is shared as a .ksr file over WhatsApp. Available in Indonesian and English. Built for members of the KSU Solok Radjo cooperative in Alahan Panjang, Solok, West Sumatra, Indonesia.
+> Kebun Radjo is a free, offline Android app for smallholder farmers to record perennial crop farms: GPS field boundaries and area, per-tree records with photos, maintenance schedules with reminders, and harvest logs. No account, no ads, no server; data stays on the phone and is shared as a .ksr file over WhatsApp. The app is available in Indonesian, English, Malay, Spanish, and Portuguese; this website is in Indonesian and English. Built for members of the KSU Solok Radjo cooperative in Alahan Panjang, Solok, West Sumatra, Indonesia.
 
 Key facts:
 - Platform: Android 7.0 and later. No iPhone version.
 - Price: free, no ads, no subscription, no in-app purchases.
-- Package: com.solokradjo.kebun (Google Play, currently in closed testing).
+- Package: com.kebunradjo.lunablue (Google Play, currently in closed testing). Versions up to 1.1.x used com.solokradjo.kebun; move data by sharing an All farms .ksr backup from the old app to the new one.
+- Direct APK: https://github.com/izanmaizan/kebun-radjo-web/releases/latest/download/kebun-radjo.apk
+- Reminders for scheduled maintenance run on the phone; cooperative announcements arrive as push notifications (Firebase Cloud Messaging, no account).
 - Works fully offline. Internet is only used to download satellite maps, crop catalogs, and to fill in elevation.
 - GPS boundary recording rejects points with accuracy worse than 20 m; area is shown in hectares.
 - 31 crops: coffee (built in), avocado, sugar palm, clove, duku, durian, gambier, guava, cashew, citrus, cocoa, rubber, cinnamon, coconut, longan, candlenut, pepper, mango, mangosteen, passion fruit, jackfruit, patchouli, nutmeg, papaya, areca nut, banana, rambutan, salak, oil palm, tea, vanilla. A farm has one main crop and optional intercrops.

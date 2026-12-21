@@ -1,7 +1,7 @@
 export const SITUS = 'https://kebun-radjo.vercel.app';
-export const PLAY = 'https://play.google.com/store/apps/details?id=com.solokradjo.kebun';
+export const PLAY = 'https://play.google.com/store/apps/details?id=com.kebunradjo.lunablue';
 export const APK = 'https://github.com/izanmaizan/kebun-radjo-web/releases/latest/download/kebun-radjo.apk';
-export const APK_VERSI = '1.1.3';
+export const APK_VERSI = '1.2.1';
 export const MASUKAN = 'https://github.com/izanmaizan/kebun-radjo-web/issues';
 export const DIPERBARUI = '2026-12-21';
 
@@ -119,6 +119,7 @@ export const teks = {
         ['Komoditas apa saja yang didukung?', 'Ada 31 komoditas, antara lain kopi, jeruk, sawit, kakao, karet, cengkeh, kayu manis, pala, lada, teh, vanili, durian, dan alpukat. Setiap kebun punya satu komoditas utama dan boleh punya beberapa tanaman sela.'],
         ['Di mana data saya disimpan? Apakah aman?', 'Data hanya disimpan di HP Anda. Tidak ada server dan tidak ada akun, jadi pengembang tidak bisa melihat catatan kebun Anda. Data hanya keluar dari HP bila Anda sendiri mengirim berkasnya.'],
         ['Bagaimana mengirim data ke koperasi atau pindah HP?', 'Pilih Kirim, lalu kirim berkas .ksr lewat WhatsApp, Bluetooth, atau Google Drive. Di HP penerima, buka berkas itu dengan Kebun Radjo. Data yang sama tidak tergandakan; yang terbaru yang dipakai.'],
+        ['Saya memakai versi lama (1.1.x). Bagaimana pindah ke versi 1.2?', 'Mulai versi 1.2, Kebun Radjo terpasang sebagai aplikasi baru di samping versi lama. Pasang versi baru, buka versi lama, pilih Kirim lalu Semua kebun, dan bagikan berkasnya ke Kebun Radjo yang baru. Setelah kebun Anda tampil di aplikasi baru, versi lama boleh dihapus.'],
         ['Apakah bisa dipakai di iPhone?', 'Belum. Saat ini Kebun Radjo hanya tersedia untuk Android 7.0 ke atas.'],
         ['Bahasa apa saja yang tersedia?', 'Bahasa Indonesia, Inggris, Melayu, Spanyol, dan Portugis (Brasil). Bawaannya mengikuti bahasa HP dan bisa diganti di Pengaturan. Bahasa lain menyusul.'],
         ['Bisakah dipasang tanpa Google Play?', 'Bisa. Unduh APK resmi di bagian Pasang langsung dari APK. Versi APK bisa diperbarui dengan menimpanya tanpa kehilangan data.'],
@@ -244,6 +245,7 @@ export const teks = {
         ['Which crops are supported?', 'There are 31 crops, including coffee, citrus, oil palm, cocoa, rubber, clove, cinnamon, nutmeg, pepper, tea, vanilla, durian, and avocado. Each farm has one main crop and can have several intercrops.'],
         ['Where is my data stored? Is it safe?', 'Data is stored only on your phone. There is no server and no account, so the developer cannot see your farm records. Data only leaves the phone when you send the file yourself.'],
         ['How do I send data to my cooperative or move to a new phone?', 'Choose Send, then share the .ksr file over WhatsApp, Bluetooth, or Google Drive. On the receiving phone, open the file with Kebun Radjo. Duplicates are not created; the newest version wins.'],
+        ['I use an old version (1.1.x). How do I move to 1.2?', 'From version 1.2, Kebun Radjo installs as a new app next to the old one. Install the new version, open the old one, choose Send, then All farms, and share the file to the new Kebun Radjo. Once your farms show up in the new app, you can remove the old version.'],
         ['Is there an iPhone version?', 'Not yet. Kebun Radjo is currently available for Android 7.0 and later.'],
         ['Which languages does it support?', 'Indonesian, English, Malay, Spanish, and Portuguese (Brazil). It follows the phone language by default and can be changed in Settings. More languages are coming.'],
         ['Can I install it without Google Play?', 'Yes. Download the official APK in the Install straight from the APK section. A newer APK installs over the old one without losing data.'],
