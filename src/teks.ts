@@ -138,7 +138,7 @@ export const teks = {
       ],
     },
     ajakan: { h2: 'Kebun tercatat rapi, mulai hari ini.', p: 'Gratis, tanpa akun, dan tetap jalan di kebun yang jauh dari sinyal.', alt: 'Ayah dan anak duduk di tepi kebun kopi saat senja, melihat HP bersama' },
-    kaki: { tagline: 'Aplikasi catatan kebun luring untuk petani.', privasi: 'Kebijakan privasi', masukan: 'Masukan', data: 'Data katalog', hak: 'Kebun Radjo', diperbarui: 'Diperbarui' },
+    kaki: { tagline: 'Aplikasi catatan kebun luring untuk petani.', privasi: 'Kebijakan privasi', masukan: 'Masukan', data: 'Data katalog', hak: 'LunaBlue', diperbarui: 'Diperbarui' },
   },
   en: {
     lang: 'en',
@@ -263,7 +263,7 @@ export const teks = {
       ],
     },
     ajakan: { h2: 'Tidy farm records, starting today.', p: 'Free, no account, and it keeps working on farms far from any signal.', alt: 'A father and child sitting at the edge of a coffee farm at dusk, looking at a phone together' },
-    kaki: { tagline: 'Offline farm record app for farmers.', privasi: 'Privacy policy', masukan: 'Feedback', data: 'Catalog data', hak: 'Kebun Radjo', diperbarui: 'Updated' },
+    kaki: { tagline: 'Offline farm record app for farmers.', privasi: 'Privacy policy', masukan: 'Feedback', data: 'Catalog data', hak: 'LunaBlue', diperbarui: 'Updated' },
   },
 } as const;
 
