@@ -15,12 +15,11 @@ const t = teks[bahasa];
 const lain: Bahasa = bahasa === 'id' ? 'en' : 'id';
 const url = (p: string) => SITUS + p;
 const kanonik = url(jalur[bahasa]);
-const b = t.jalur.beranda === '/' ? '' : t.jalur.beranda;
 const tautanNav: [string, string, string | undefined][] = [
-  [`${b}/#fitur`, t.nav.fitur, undefined],
-  [`${b}/#komoditas`, t.nav.komoditas, undefined],
-  [`${b}/#cara`, t.nav.cara, undefined],
-  [`${b}/#faq`, t.nav.faq, undefined],
+  [`${t.jalur.beranda}#fitur`, t.nav.fitur, undefined],
+  [`${t.jalur.beranda}#komoditas`, t.nav.komoditas, undefined],
+  [`${t.jalur.beranda}#cara`, t.nav.cara, undefined],
+  [`${t.jalur.beranda}#faq`, t.nav.faq, undefined],
   [t.jalur.alternatif, t.nav.alternatif, undefined],
   [jalur[lain], t.nav.bahasa, lain],
 ];
