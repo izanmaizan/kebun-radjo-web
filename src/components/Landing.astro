@@ -1,6 +1,6 @@
 ---
 import Dasar from '../layouts/Dasar.astro';
-import { SITUS, PLAY, MASUKAN, KODE_KOMODITAS, teks, type Bahasa } from '../teks';
+import { SITUS, PLAY, APK, APK_VERSI, APK_SHA, MASUKAN, KODE_KOMODITAS, teks, type Bahasa } from '../teks';
 
 interface Props { bahasa: Bahasa }
 const { bahasa } = Astro.props;
@@ -24,7 +24,7 @@ const jsonld = [
     applicationSubCategory: bahasa === 'id' ? 'Pertanian' : 'Agriculture',
     inLanguage: ['id', 'en'],
     installUrl: PLAY,
-    downloadUrl: PLAY,
+    downloadUrl: APK,
     image: `${SITUS}/ikon-512.png`,
     screenshot: ['layar-1', 'layar-2', 'layar-3', 'layar-kebun'].map((s) => `${SITUS}/img/${s}.webp`),
     featureList: t.fitur.daftar.map(([, j, i]) => `${j}: ${i}`),
@@ -61,7 +61,7 @@ const lb = t.layar.alt;
         <a class="tautan" href="#cara">{t.hero.cta2}</a>
       </div>
       <p class="ciri">{t.hero.chip.join(' · ')}</p>
-      <p class="status">{t.hero.status.split('?')[0]}? <a href={MASUKAN} rel="noopener">{t.hero.status.split('?').slice(1).join('?').trim()}</a></p>
+      <p class="status">{t.hero.status} <a href="#apk">{t.hero.statusApk}</a></p>
     </div>
   </section>
 
@@ -164,12 +164,26 @@ const lb = t.layar.alt;
     </div>
   </section>
 
+  <section id="apk" class="apk wadah" aria-labelledby="apk-j">
+    <div class="apk-kepala">
+      <h2 id="apk-j">{t.apk.h2}</h2>
+      <p>{t.apk.p}</p>
+      <a class="tombol" href={APK} download>{t.apk.tombol} {APK_VERSI}</a>
+      <small>{t.apk.ukuran}</small>
+    </div>
+    <ol class="apk-langkah">
+      {t.apk.langkah.map(([j, i]) => <li><b>{j}</b><span>{i}</span></li>)}
+    </ol>
+    <p class="apk-sidik">{t.apk.sha}: <code>{APK_SHA}</code> · <a href="https://github.com/izanmaizan/kebun-radjo-web/releases">{t.apk.rilis}</a></p>
+  </section>
+
   <section class="ajakan">
     <img {...gambar('ajakan', 960, 1672)} sizes="100vw" width="1672" height="941" alt={t.ajakan.alt} loading="lazy" />
     <div class="wadah ajakan-isi">
       <h2>{t.ajakan.h2}</h2>
       <p>{t.ajakan.p}</p>
       <a class="tombol" href={PLAY} rel="noopener">{t.hero.cta}</a>
+      <a class="ajakan-apk" href="#apk">{t.apk.tombol}</a>
     </div>
   </section>
 </Dasar>

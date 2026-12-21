@@ -1,5 +1,8 @@
 export const SITUS = 'https://kebun-radjo.vercel.app';
 export const PLAY = 'https://play.google.com/store/apps/details?id=com.solokradjo.kebun';
+export const APK = 'https://github.com/izanmaizan/kebun-radjo-web/releases/latest/download/kebun-radjo.apk';
+export const APK_VERSI = '1.1.0';
+export const APK_SHA = '0487247057384adf2780e46bb34e4725c3b9425aeaa563353f2aa496a5ee062f';
 export const MASUKAN = 'https://github.com/izanmaizan/kebun-radjo-web/issues';
 export const DIPERBARUI = '2026-12-21';
 
@@ -26,7 +29,7 @@ export const teks = {
       cta: 'Unduh di Google Play',
       cta2: 'Lihat cara kerjanya',
       chip: ['Gratis', 'Tanpa akun', 'Tanpa iklan', 'Android 7.0+'],
-      status: 'Sedang uji tertutup di Google Play. Ingin ikut mencoba lebih dulu? Hubungi kami.',
+      status: 'Sedang uji tertutup di Google Play.', statusApk: 'Unduh APK-nya langsung',
       alt: 'Petani memegang HP di tepi kebun kopi yang batasnya ditandai garis putus-putus, dengan danau dan bukit berkabut di belakang',
     },
     ringkasan: {
@@ -77,7 +80,7 @@ export const teks = {
     cara: {
       h2: 'Mulai dalam 4 langkah',
       daftar: [
-        ['Pasang aplikasinya', 'Unduh dari Google Play. Ukurannya kecil dan tidak perlu mendaftar akun.'],
+        ['Pasang aplikasinya', 'Unduh dari Google Play, atau langsung dari APK di halaman ini. Tidak perlu mendaftar akun.'],
         ['Pilih komoditas', 'Tentukan tanaman utama dan tanaman sela kebun Anda. Ukuran unduhan katalog tampil sebelum diunduh.'],
         ['Rekam batas kebun', 'Nyalakan GPS dan berjalan mengelilingi kebun, atau ketuk sudut-sudutnya di peta.'],
         ['Catat setiap hari', 'Tambah pohon, perawatan, dan panen. Kirim berkasnya ke koperasi kapan pun dibutuhkan.'],
@@ -118,10 +121,24 @@ export const teks = {
         ['Di mana data saya disimpan? Apakah aman?', 'Data hanya disimpan di HP Anda. Tidak ada server dan tidak ada akun, jadi pengembang tidak bisa melihat catatan kebun Anda. Data hanya keluar dari HP bila Anda sendiri mengirim berkasnya.'],
         ['Bagaimana mengirim data ke koperasi atau pindah HP?', 'Pilih Kirim, lalu kirim berkas .ksr lewat WhatsApp, Bluetooth, atau Google Drive. Di HP penerima, buka berkas itu dengan Kebun Radjo. Data yang sama tidak tergandakan; yang terbaru yang dipakai.'],
         ['Apakah bisa dipakai di iPhone?', 'Belum. Saat ini Kebun Radjo hanya tersedia untuk Android 7.0 ke atas.'],
-        ['Apakah tersedia dalam bahasa Inggris?', 'Ya. Aplikasi tersedia dalam bahasa Indonesia dan bahasa Inggris.'],
+        ['Bahasa apa saja yang tersedia?', 'Bahasa Indonesia, Inggris, Melayu, Spanyol, dan Portugis (Brasil). Bawaannya mengikuti bahasa HP dan bisa diganti di Pengaturan. Bahasa lain menyusul.'],
+        ['Bisakah dipasang tanpa Google Play?', 'Bisa. Unduh APK resmi di bagian Pasang langsung dari APK. Versi APK bisa diperbarui dengan menimpanya tanpa kehilangan data.'],
         ['Apakah Kebun Radjo membantu kepatuhan EUDR?', 'Kebun Radjo menyimpan batas kebun sebagai poligon koordinat, yang bisa menjadi bahan data geolokasi. Namun Kebun Radjo bukan alat sertifikasi atau uji tuntas EUDR.'],
         ['Siapa yang membuat Kebun Radjo?', 'Kebun Radjo dikembangkan untuk petani anggota Koperasi Serba Usaha (KSU) Solok Radjo di Alahan Panjang, Sumatera Barat. Masukan dan laporan masalah bisa disampaikan lewat halaman masukan.'],
       ],
+    },
+    apk: {
+      h2: 'Pasang langsung dari APK',
+      p: 'Versi Google Play sedang ditinjau. Sambil menunggu, pasang aplikasinya dari berkas APK resmi ini.',
+      tombol: 'Unduh APK',
+      ukuran: '83 MB, Android 7 ke atas',
+      langkah: [
+        ['Pasang', 'Buka berkas yang terunduh. Bila diminta, izinkan browser Anda memasang aplikasi dari sumber tidak dikenal.'],
+        ['Perbarui', 'APK versi baru bisa dipasang menimpa versi lama. Data kebun tetap ada.'],
+        ['Pindah ke Google Play', 'Cadangkan dulu lewat Kirim, lalu Semua kebun. Hapus APK ini, pasang dari Play, lalu terima berkas cadangannya. Keduanya tidak bisa saling menimpa karena tanda tangannya berbeda.'],
+      ],
+      sha: 'Sidik SHA-256',
+      rilis: 'Semua rilis',
     },
     ajakan: { h2: 'Kebun tercatat rapi, mulai hari ini.', p: 'Gratis, tanpa akun, dan tetap jalan di kebun yang jauh dari sinyal.', alt: 'Ayah dan anak duduk di tepi kebun kopi saat senja, melihat HP bersama' },
     kaki: { tagline: 'Aplikasi catatan kebun luring untuk petani.', privasi: 'Kebijakan privasi', masukan: 'Masukan', data: 'Data katalog', hak: 'Kebun Radjo', diperbarui: 'Diperbarui' },
@@ -139,7 +156,7 @@ export const teks = {
       cta: 'Get it on Google Play',
       cta2: 'See how it works',
       chip: ['Free', 'No account', 'No ads', 'Android 7.0+'],
-      status: 'Currently in closed testing on Google Play. Want early access? Get in touch.',
+      status: 'Currently in closed testing on Google Play.', statusApk: 'Download the APK directly',
       alt: 'A farmer holding a phone at the edge of a coffee farm outlined with a dashed boundary, with a lake and misty hills behind',
     },
     ringkasan: {
@@ -190,7 +207,7 @@ export const teks = {
     cara: {
       h2: 'Start in 4 steps',
       daftar: [
-        ['Install the app', 'Download from Google Play. It is small and needs no sign-up.'],
+        ['Install the app', 'Download from Google Play, or straight from the APK on this page. No sign-up needed.'],
         ['Choose your crops', 'Pick the main crop and intercrops of each farm. The catalog download size is shown first.'],
         ['Record the boundary', 'Turn on GPS and walk around the farm, or tap its corners on the map.'],
         ['Log every day', 'Add trees, tasks, and harvests. Send the file to your cooperative whenever needed.'],
@@ -231,10 +248,24 @@ export const teks = {
         ['Where is my data stored? Is it safe?', 'Data is stored only on your phone. There is no server and no account, so the developer cannot see your farm records. Data only leaves the phone when you send the file yourself.'],
         ['How do I send data to my cooperative or move to a new phone?', 'Choose Send, then share the .ksr file over WhatsApp, Bluetooth, or Google Drive. On the receiving phone, open the file with Kebun Radjo. Duplicates are not created; the newest version wins.'],
         ['Is there an iPhone version?', 'Not yet. Kebun Radjo is currently available for Android 7.0 and later.'],
-        ['Which languages does it support?', 'The app is available in English and Indonesian.'],
+        ['Which languages does it support?', 'Indonesian, English, Malay, Spanish, and Portuguese (Brazil). It follows the phone language by default and can be changed in Settings. More languages are coming.'],
+        ['Can I install it without Google Play?', 'Yes. Download the official APK in the Install straight from the APK section. A newer APK installs over the old one without losing data.'],
         ['Does Kebun Radjo help with EUDR compliance?', 'Kebun Radjo stores farm boundaries as coordinate polygons, which can serve as input for geolocation data. It is not an EUDR certification or due diligence tool.'],
         ['Who makes Kebun Radjo?', 'Kebun Radjo was developed for members of the KSU Solok Radjo multipurpose cooperative in Alahan Panjang, West Sumatra, Indonesia. Feedback and bug reports are welcome on the feedback page.'],
       ],
+    },
+    apk: {
+      h2: 'Install straight from the APK',
+      p: 'The Google Play version is under review. In the meantime, install the app from this official APK file.',
+      tombol: 'Download APK',
+      ukuran: '83 MB, Android 7 or later',
+      langkah: [
+        ['Install', 'Open the downloaded file. If asked, allow your browser to install apps from unknown sources.'],
+        ['Update', 'A newer APK installs over the old one. Your farm data stays.'],
+        ['Move to Google Play', 'Back up first with Send, then All farms. Remove this APK, install from Play, then receive the backup file. The two cannot install over each other because their signatures differ.'],
+      ],
+      sha: 'SHA-256 fingerprint',
+      rilis: 'All releases',
     },
     ajakan: { h2: 'Tidy farm records, starting today.', p: 'Free, no account, and it keeps working on farms far from any signal.', alt: 'A father and child sitting at the edge of a coffee farm at dusk, looking at a phone together' },
     kaki: { tagline: 'Offline farm record app for farmers.', privasi: 'Privacy policy', masukan: 'Feedback', data: 'Catalog data', hak: 'Kebun Radjo', diperbarui: 'Updated' },

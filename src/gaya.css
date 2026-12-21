@@ -172,6 +172,17 @@ td.sebagian { color: var(--redup); }
 .faq details p { color: var(--redup); max-width: 42rem; }
 
 /* Ajakan akhir: ilustrasi senja penuh lebar, teks di ruang kosong kanan gambar */
+.apk { display: grid; gap: 2rem 4rem; padding-block: clamp(3.5rem, 8vw, 6rem); border-top: 1px solid var(--pasir); }
+.apk-kepala p { color: var(--redup); max-width: 32rem; }
+.apk-kepala small { display: block; margin-top: .6rem; color: var(--redup); font-size: .88rem; }
+.apk-langkah { list-style: none; counter-reset: l; padding: 0; margin: 0; display: grid; gap: 1.4rem; }
+.apk-langkah li { counter-increment: l; display: grid; grid-template-columns: 2.2rem 1fr; gap: .1rem .9rem; }
+.apk-langkah li::before { content: counter(l); grid-row: span 2; font: 600 1.5rem/1.1 var(--serif); color: var(--ceri); }
+.apk-langkah span { color: var(--redup); }
+.apk-sidik { grid-column: 1 / -1; margin: 0; font-size: .82rem; color: var(--redup); overflow-wrap: anywhere; }
+.apk-sidik code { font-size: .78rem; }
+@media (min-width: 960px) { .apk { grid-template-columns: 1fr 1.25fr; align-items: start; } }
+.ajakan-apk { display: inline-block; margin-left: 1.25rem; color: #fff; min-height: 44px; line-height: 48px; }
 .ajakan { display: grid; background: var(--hutan); color: #fff; }
 .ajakan img { width: 100%; height: 100%; object-fit: cover; object-position: left center; }
 .ajakan-isi { padding-block: 2.5rem 3rem; }
