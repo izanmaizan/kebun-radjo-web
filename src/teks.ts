@@ -2,7 +2,6 @@ export const SITUS = 'https://kebun-radjo.vercel.app';
 export const PLAY = 'https://play.google.com/store/apps/details?id=com.solokradjo.kebun';
 export const APK = 'https://github.com/izanmaizan/kebun-radjo-web/releases/latest/download/kebun-radjo.apk';
 export const APK_VERSI = '1.1.0';
-export const APK_SHA = '0487247057384adf2780e46bb34e4725c3b9425aeaa563353f2aa496a5ee062f';
 export const MASUKAN = 'https://github.com/izanmaizan/kebun-radjo-web/issues';
 export const DIPERBARUI = '2026-12-21';
 
@@ -20,7 +19,7 @@ export const teks = {
     lang: 'id-ID',
     og: '/og-id.jpg',
     jalur: { beranda: '/', privasi: '/privasi', alternatif: '/alternatif' },
-    nav: { fitur: 'Fitur', komoditas: 'Komoditas', cara: 'Cara pakai', faq: 'Tanya jawab', alternatif: 'Perbandingan', unduh: 'Unduh aplikasi', bahasa: 'English', menu: 'Menu' },
+    nav: { fitur: 'Fitur', komoditas: 'Komoditas', cara: 'Cara pakai', faq: 'Tanya jawab', alternatif: 'Perbandingan', unduh: 'Unduh aplikasi', bahasa: 'English', pilihBahasa: 'Pilih bahasa', menu: 'Menu' },
     judul: 'Kebun Radjo: Aplikasi Catatan Kebun Offline untuk Petani',
     deskripsi: 'Aplikasi Android gratis untuk petani: ukur batas lahan dengan GPS, data pohon dan foto, jadwal pupuk, catat panen, dan kirim data lewat WhatsApp. Jalan tanpa internet, tanpa akun. 31 komoditas.',
     hero: {
@@ -137,8 +136,6 @@ export const teks = {
         ['Perbarui', 'APK versi baru bisa dipasang menimpa versi lama. Data kebun tetap ada.'],
         ['Pindah ke Google Play', 'Cadangkan dulu lewat Kirim, lalu Semua kebun. Hapus APK ini, pasang dari Play, lalu terima berkas cadangannya. Keduanya tidak bisa saling menimpa karena tanda tangannya berbeda.'],
       ],
-      sha: 'Sidik SHA-256',
-      rilis: 'Semua rilis',
     },
     ajakan: { h2: 'Kebun tercatat rapi, mulai hari ini.', p: 'Gratis, tanpa akun, dan tetap jalan di kebun yang jauh dari sinyal.', alt: 'Ayah dan anak duduk di tepi kebun kopi saat senja, melihat HP bersama' },
     kaki: { tagline: 'Aplikasi catatan kebun luring untuk petani.', privasi: 'Kebijakan privasi', masukan: 'Masukan', data: 'Data katalog', hak: 'Kebun Radjo', diperbarui: 'Diperbarui' },
@@ -147,7 +144,7 @@ export const teks = {
     lang: 'en',
     og: '/og-en.jpg',
     jalur: { beranda: '/en', privasi: '/en/privacy', alternatif: '/en/alternatives' },
-    nav: { fitur: 'Features', komoditas: 'Crops', cara: 'How it works', faq: 'FAQ', alternatif: 'Compare', unduh: 'Get the app', bahasa: 'Bahasa Indonesia', menu: 'Menu' },
+    nav: { fitur: 'Features', komoditas: 'Crops', cara: 'How it works', faq: 'FAQ', alternatif: 'Compare', unduh: 'Get the app', bahasa: 'Bahasa Indonesia', pilihBahasa: 'Choose language', menu: 'Menu' },
     judul: 'Kebun Radjo: Offline Farm Record App for Smallholder Farmers',
     deskripsi: 'Free Android app for farmers: map field boundaries with GPS, record trees and photos, schedule fertilizing, log harvests, and share data over WhatsApp. Works offline, no account. 31 crops.',
     hero: {
@@ -264,8 +261,6 @@ export const teks = {
         ['Update', 'A newer APK installs over the old one. Your farm data stays.'],
         ['Move to Google Play', 'Back up first with Send, then All farms. Remove this APK, install from Play, then receive the backup file. The two cannot install over each other because their signatures differ.'],
       ],
-      sha: 'SHA-256 fingerprint',
-      rilis: 'All releases',
     },
     ajakan: { h2: 'Tidy farm records, starting today.', p: 'Free, no account, and it keeps working on farms far from any signal.', alt: 'A father and child sitting at the edge of a coffee farm at dusk, looking at a phone together' },
     kaki: { tagline: 'Offline farm record app for farmers.', privasi: 'Privacy policy', masukan: 'Feedback', data: 'Catalog data', hak: 'Kebun Radjo', diperbarui: 'Updated' },

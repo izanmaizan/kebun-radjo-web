@@ -6,7 +6,6 @@ interface Props {
   bahasa: Bahasa;
   judul: string;
   deskripsi: string;
-  /** Jalur halaman ini dan pasangannya di bahasa lain, untuk canonical dan hreflang. */
   jalur: { id: string; en: string };
   jsonld?: object[];
 }
@@ -15,13 +14,15 @@ const t = teks[bahasa];
 const lain: Bahasa = bahasa === 'id' ? 'en' : 'id';
 const url = (p: string) => SITUS + p;
 const kanonik = url(jalur[bahasa]);
-const tautanNav: [string, string, string | undefined][] = [
-  [`${t.jalur.beranda}#fitur`, t.nav.fitur, undefined],
-  [`${t.jalur.beranda}#komoditas`, t.nav.komoditas, undefined],
-  [`${t.jalur.beranda}#cara`, t.nav.cara, undefined],
-  [`${t.jalur.beranda}#faq`, t.nav.faq, undefined],
-  [t.jalur.alternatif, t.nav.alternatif, undefined],
-  [jalur[lain], t.nav.bahasa, lain],
+const tautanNav: [string, string][] = [
+  ['fitur', t.nav.fitur],
+  ['komoditas', t.nav.komoditas],
+  ['cara', t.nav.cara],
+  ['faq', t.nav.faq],
+];
+const pilihanBahasa: { kode: Bahasa; label: string; nama: string }[] = [
+  { kode: 'id', label: 'ID', nama: 'Bahasa Indonesia' },
+  { kode: 'en', label: 'EN', nama: 'English' },
 ];
 
 const organisasi = {
@@ -88,15 +89,21 @@ const grafik = {
         <span>Kebun Radjo</span>
       </a>
       <nav class="nav-lebar" aria-label={t.nav.menu}>
-        {tautanNav.map(([h, l, bh]) => <a href={h} hreflang={bh} lang={bh}>{l}</a>)}
+        {tautanNav.map(([id, l]) => <a href={`${t.jalur.beranda}#${id}`} data-bagian={id}>{l}</a>)}
       </nav>
+      <div class="bahasa" role="group" aria-label={t.nav.pilihBahasa}>
+        {pilihanBahasa.map((b) => b.kode === bahasa
+          ? <span aria-current="true" title={b.nama}>{b.label}</span>
+          : <a href={jalur[b.kode]} hreflang={b.kode} lang={b.kode} title={b.nama} aria-label={b.nama}>{b.label}</a>)}
+      </div>
+      <a class="tombol kecil" href={`${t.jalur.beranda}#apk`}>{t.nav.unduh}</a>
       <details class="menu">
         <summary>{t.nav.menu}</summary>
         <nav aria-label={t.nav.menu}>
-          {tautanNav.map(([h, l, bh]) => <a href={h} hreflang={bh} lang={bh}>{l}</a>)}
+          {tautanNav.map(([id, l]) => <a href={`${t.jalur.beranda}#${id}`}>{l}</a>)}
+          <a class="tombol" href={`${t.jalur.beranda}#apk`}>{t.nav.unduh}</a>
         </nav>
       </details>
-      <a class="tombol kecil" href={`${t.jalur.beranda}#apk`}>{t.nav.unduh}</a>
     </div>
   </header>
   <main id="isi">
@@ -121,5 +128,28 @@ const grafik = {
       <p class="kecil-teks">© 2026 {t.kaki.hak} · {t.kaki.diperbarui} <time datetime={DIPERBARUI}>{new Date(DIPERBARUI).toLocaleDateString(t.lang, { day: 'numeric', month: 'long', year: 'numeric' })}</time></p>
     </div>
   </footer>
+  <script>
+    const tautan = [...document.querySelectorAll<HTMLAnchorElement>('.nav-lebar a[data-bagian]')];
+    const bagian = tautan.map((a) => document.getElementById(a.dataset.bagian!)).filter((b): b is HTMLElement => !!b);
+    if (bagian.length) {
+      const amati = new IntersectionObserver((isi) => {
+        for (const e of isi) {
+          if (!e.isIntersecting) continue;
+          for (const a of tautan) a.toggleAttribute('aria-current', a.dataset.bagian === e.target.id);
+        }
+      }, { rootMargin: '-45% 0px -50% 0px' });
+      bagian.forEach((b) => amati.observe(b));
+    }
+    const menu = document.querySelector<HTMLDetailsElement>('.menu');
+    if (menu) {
+      menu.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => (menu.open = false)));
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && menu.open) {
+          menu.open = false;
+          menu.querySelector('summary')?.focus();
+        }
+      });
+    }
+  </script>
 </body>
 </html>

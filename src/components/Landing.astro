@@ -1,6 +1,6 @@
 ---
 import Dasar from '../layouts/Dasar.astro';
-import { SITUS, PLAY, APK, APK_VERSI, APK_SHA, MASUKAN, KODE_KOMODITAS, teks, type Bahasa } from '../teks';
+import { SITUS, PLAY, APK, APK_VERSI, MASUKAN, KODE_KOMODITAS, teks, type Bahasa } from '../teks';
 
 interface Props { bahasa: Bahasa }
 const { bahasa } = Astro.props;
@@ -174,7 +174,6 @@ const lb = t.layar.alt;
     <ol class="apk-langkah">
       {t.apk.langkah.map(([j, i]) => <li><b>{j}</b><span>{i}</span></li>)}
     </ol>
-    <p class="apk-sidik">{t.apk.sha}: <code>{APK_SHA}</code> · <a href="https://github.com/izanmaizan/kebun-radjo-web/releases">{t.apk.rilis}</a></p>
   </section>
 
   <section class="ajakan">

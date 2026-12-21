@@ -40,20 +40,26 @@ dl, dd { margin: 0; }
 
 /* Kepala: satu-satunya elemen dengan blur, supaya isi tetap terbaca saat menggulir di atas ilustrasi */
 .kepala { position: sticky; top: 0; z-index: 5; background: rgb(244 241 230 / .9); backdrop-filter: blur(8px); border-bottom: 1px solid var(--pasir); }
-.kepala-isi { display: flex; align-items: center; gap: 1.5rem; min-height: 4rem; }
-.merek { display: flex; align-items: center; gap: .55rem; font-family: var(--serif); font-weight: 600; font-size: 1.2rem; text-decoration: none; color: inherit; }
-.nav-lebar { display: none; margin-left: auto; gap: .15rem; }
-.nav-lebar a { padding: .5rem .65rem; font-size: .95rem; text-decoration: none; border-radius: 4px; }
+.kepala-isi { display: flex; align-items: center; gap: 1rem; min-height: 4rem; }
+.merek { display: flex; align-items: center; gap: .55rem; margin-right: auto; font-family: var(--serif); font-weight: 600; font-size: 1.2rem; text-decoration: none; color: inherit; }
+.nav-lebar { display: none; gap: .15rem; }
+.nav-lebar a { position: relative; padding: .5rem .7rem; font-size: .95rem; text-decoration: none; border-radius: 4px; }
 .nav-lebar a:hover { background: var(--pasir); }
-.menu { margin-left: auto; }
+.nav-lebar a[aria-current]::after { content: ''; position: absolute; left: .7rem; right: .7rem; bottom: .2rem; border-bottom: 2px dashed var(--ceri); }
+.bahasa { display: flex; border: 1px solid var(--pasir); border-radius: 6px; padding: 2px; font-size: .82rem; font-weight: 600; letter-spacing: .02em; }
+.bahasa > * { display: grid; place-items: center; min-width: 2.4rem; min-height: 40px; padding: 0 .5rem; border-radius: 4px; text-decoration: none; }
+.bahasa span { background: var(--hutan); color: var(--krem); }
+.bahasa a { color: var(--redup); }
+.bahasa a:hover { background: var(--pasir); color: var(--hutan); }
 .menu summary { list-style: none; padding: .6rem .9rem; min-height: 44px; display: flex; align-items: center; border: 1px solid var(--pasir); border-radius: 6px; font-weight: 600; }
 .menu summary::-webkit-details-marker { display: none; }
-.menu nav { position: absolute; right: 1.25rem; top: 3.9rem; display: grid; background: var(--krem); border: 1px solid var(--pasir); border-radius: 8px; padding: .4rem; min-width: 14rem; }
-.menu nav a { padding: .7rem .8rem; text-decoration: none; border-radius: 4px; }
+.menu nav { position: absolute; left: 1.25rem; right: 1.25rem; top: 4.4rem; display: grid; gap: .15rem; background: var(--krem); border: 1px solid var(--pasir); border-radius: 8px; padding: .5rem; box-shadow: 0 12px 30px rgb(18 48 42 / .12); }
+.menu nav a { padding: .8rem .8rem; text-decoration: none; border-radius: 4px; }
 .menu nav a:hover { background: var(--pasir); }
+.menu nav .tombol { justify-content: center; margin-top: .35rem; color: #fff; }
+.menu nav .tombol:hover { background: var(--lumut); }
 @media (min-width: 960px) { .nav-lebar { display: flex; } .menu { display: none; } }
-@media (max-width: 959px) { .kepala .tombol { display: none; } }
-
+@media (max-width: 959px) { .kepala-isi > .tombol { display: none; } }
 .tombol { display: inline-flex; align-items: center; min-height: 48px; padding: .75rem 1.35rem; border-radius: 6px; background: var(--hutan); color: #fff; font-weight: 600; text-decoration: none; transition: background .15s; }
 .tombol:hover { background: var(--lumut); }
 .tombol:active { transform: translateY(1px); }
@@ -179,8 +185,6 @@ td.sebagian { color: var(--redup); }
 .apk-langkah li { counter-increment: l; display: grid; grid-template-columns: 2.2rem 1fr; gap: .1rem .9rem; }
 .apk-langkah li::before { content: counter(l); grid-row: span 2; font: 600 1.5rem/1.1 var(--serif); color: var(--ceri); }
 .apk-langkah span { color: var(--redup); }
-.apk-sidik { grid-column: 1 / -1; margin: 0; font-size: .82rem; color: var(--redup); overflow-wrap: anywhere; }
-.apk-sidik code { font-size: .78rem; }
 @media (min-width: 960px) { .apk { grid-template-columns: 1fr 1.25fr; align-items: start; } }
 .ajakan-apk { display: inline-block; margin-left: 1.25rem; color: #fff; min-height: 44px; line-height: 48px; }
 .ajakan { display: grid; background: var(--hutan); color: #fff; }
