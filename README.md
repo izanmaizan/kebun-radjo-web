@@ -18,6 +18,8 @@ npm run dev     # http://localhost:4321
 npm run build   # hasil di dist/
 ```
 
+Setelah terbit, jalankan `sh kabari-indexnow.sh` agar Bing dan mesin pencari lain segera merayapi ulang. Situs terdaftar di Google Search Console dan Bing Webmaster Tools (tag verifikasi ada di `src/layouts/Dasar.astro`, jangan dihapus).
+
 Teks halaman ada di `src/teks.ts` (kedua bahasa berdampingan). Jalur `/privasi`, `/katalog/*`, `/peta/*`, dan `/ksr/*` dipakai aplikasi dan Play Console: jangan diubah.
 
 ## Memperbarui katalog
