@@ -110,14 +110,21 @@ dl, dd { margin: 0; }
 .juga dd { color: var(--redup); }
 @media (min-width: 860px) { .juga { grid-template-columns: 1fr 1fr; gap: 3rem; } }
 
-/* Komoditas: panorama penuh lebar sebagai satu-satunya bagian yang keluar dari kolom */
 .komoditas { padding-top: clamp(3.5rem, 8vw, 6rem); }
 .kom-isi { display: grid; gap: 1rem 4rem; }
-.kom-isi > p { color: var(--redup); max-width: 34rem; }
-.daftar-kom { columns: 2; column-gap: 2rem; list-style: none; padding: 0; margin: 0; font-size: .98rem; }
-.daftar-kom li { padding: .2rem 0; break-inside: avoid; }
-@media (min-width: 640px) { .daftar-kom { columns: 3; } }
-@media (min-width: 960px) { .kom-isi { grid-template-columns: 1fr 1.1fr; grid-template-rows: auto 1fr; align-items: start; } .kom-isi h2, .kom-isi > p { grid-column: 1; } .daftar-kom { grid-column: 2; grid-row: 1 / span 2; columns: 3; } }
+.kom-teks p { color: var(--redup); max-width: 34rem; }
+.daftar-kom { display: grid; grid-template-columns: repeat(auto-fill, minmax(6.5rem, 1fr)); gap: .4rem; list-style: none; padding: 0; margin: 0; }
+.daftar-kom li { display: grid; justify-items: center; align-content: start; gap: .15rem; padding: .6rem .3rem .7rem; border-radius: 8px; text-align: center; font-size: .92rem; line-height: 1.25; transition: background-color .2s ease; }
+.daftar-kom li img { width: 4.25rem; height: 4.25rem; transition: transform .25s ease; }
+.daftar-kom li:hover { background: var(--pasir); }
+.daftar-kom li:hover img { transform: translateY(-3px) rotate(-4deg); }
+.daftar-kom small { font-size: .72rem; color: var(--ceri); }
+.kom-lagi a { display: grid; justify-items: center; gap: .15rem; text-decoration: none; color: var(--hutan); width: 100%; }
+.kom-lagi b { display: grid; place-items: center; width: 4.25rem; height: 4.25rem; border: 1.5px dashed var(--lumut); border-radius: 50%; font: 400 1.8rem/1 var(--serif); color: var(--lumut); transition: border-color .2s ease, color .2s ease; }
+.kom-lagi a:hover b { border-color: var(--ceri); color: var(--ceri); }
+.kom-lagi small { text-decoration: underline; text-underline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { .daftar-kom li img, .daftar-kom li, .kom-lagi b { transition: none; } .daftar-kom li:hover img { transform: none; } }
+@media (min-width: 960px) { .kom-isi { grid-template-columns: 1fr 1.25fr; align-items: start; } .kom-teks { position: sticky; top: 7rem; } }
 .komoditas > img { width: 100%; margin-top: 2.5rem; }
 
 .layar-bagian { padding-block: clamp(3.5rem, 8vw, 6rem); }

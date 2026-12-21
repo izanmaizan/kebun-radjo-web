@@ -5,6 +5,8 @@ export const DIPERBARUI = '2026-12-21';
 
 export type Bahasa = 'id' | 'en';
 
+export const KODE_KOMODITAS = ['kopi', 'alpukat', 'aren', 'cengkeh', 'duku', 'durian', 'gambir', 'jambu-biji', 'jambu-mete', 'jeruk', 'kakao', 'karet', 'kayu-manis', 'kelapa', 'kelengkeng', 'kemiri', 'lada', 'mangga', 'manggis', 'markisa', 'nangka', 'nilam', 'pala', 'pepaya', 'pinang', 'pisang', 'rambutan', 'salak', 'sawit', 'teh', 'vanili'];
+
 const KOMODITAS = {
   id: ['Kopi', 'Alpukat', 'Aren', 'Cengkeh', 'Duku', 'Durian', 'Gambir', 'Jambu biji', 'Jambu mete', 'Jeruk', 'Kakao', 'Karet', 'Kayu manis', 'Kelapa', 'Kelengkeng', 'Kemiri', 'Lada', 'Mangga', 'Manggis', 'Markisa', 'Nangka', 'Nilam', 'Pala', 'Pepaya', 'Pinang', 'Pisang', 'Rambutan', 'Salak', 'Sawit', 'Teh', 'Vanili'],
   en: ['Coffee', 'Avocado', 'Sugar palm', 'Clove', 'Duku (langsat)', 'Durian', 'Gambier', 'Guava', 'Cashew', 'Citrus', 'Cocoa', 'Rubber', 'Cinnamon', 'Coconut', 'Longan', 'Candlenut', 'Pepper', 'Mango', 'Mangosteen', 'Passion fruit', 'Jackfruit', 'Patchouli', 'Nutmeg', 'Papaya', 'Areca nut', 'Banana', 'Rambutan', 'Snake fruit (salak)', 'Oil palm', 'Tea', 'Vanilla'],
@@ -66,6 +68,9 @@ export const teks = {
       h2: 'Satu aplikasi untuk 31 komoditas',
       sub: 'Kopi sudah tersedia di aplikasi. Komoditas lain diunduh sekali, sesuai pilihan Anda, lengkap dengan bentuk panen, mutu, varietas, dan perawatan khasnya. Satu kebun boleh punya beberapa tanaman sela.',
       daftar: KOMODITAS.id,
+      bawaan: 'bawaan',
+      menyusul: 'Komoditas lain menyusul',
+      usul: 'Usulkan komoditas',
       alt: 'Panorama kebun kopi, jeruk, sawit, kayu manis, cabai, bawang, teh, dan kakao di perbukitan berkabut',
     },
     layar: { h2: 'Lihat aplikasinya', alt: ['Beranda: ringkasan kebun, jadwal, dan produksi', 'Daftar kebun dengan luas dan jumlah pohon', 'Jadwal perawatan yang akan datang', 'Detail kebun dengan batas lahan di peta satelit'] },
@@ -176,6 +181,9 @@ export const teks = {
       h2: 'One app for 31 crops',
       sub: 'Coffee is built in. Other crops download once, as you choose them, with their harvest forms, grades, varieties, and typical care. A farm can have several intercrops.',
       daftar: KOMODITAS.en,
+      bawaan: 'built in',
+      menyusul: 'More crops coming',
+      usul: 'Suggest a crop',
       alt: 'Panorama of coffee, citrus, oil palm, cinnamon, chili, shallot, tea, and cocoa crops across misty hills',
     },
     layar: { h2: 'See the app', alt: ['Home: farm summary, schedule, and production', 'Farm list with area and tree count', 'Upcoming maintenance schedule', 'Farm detail with boundary on satellite map'] },

@@ -4,187 +4,218 @@
       "kode": "kopi",
       "nama": "Kopi",
       "versi": 2,
-      "ukuran_byte": 59019
+      "ukuran_byte": 59047,
+      "ikon": "ikon/kopi.webp"
     },
     {
       "kode": "alpukat",
       "nama": "Alpukat",
       "versi": 1,
-      "ukuran_byte": 173341
+      "ukuran_byte": 173372,
+      "ikon": "ikon/alpukat.webp"
     },
     {
       "kode": "aren",
       "nama": "Aren",
       "versi": 1,
-      "ukuran_byte": 197116
+      "ukuran_byte": 197144,
+      "ikon": "ikon/aren.webp"
     },
     {
       "kode": "cengkeh",
       "nama": "Cengkeh",
       "versi": 1,
-      "ukuran_byte": 305237
+      "ukuran_byte": 305268,
+      "ikon": "ikon/cengkeh.webp"
     },
     {
       "kode": "duku",
       "nama": "Duku",
       "versi": 1,
-      "ukuran_byte": 114097
+      "ukuran_byte": 114125,
+      "ikon": "ikon/duku.webp"
     },
     {
       "kode": "durian",
       "nama": "Durian",
       "versi": 1,
-      "ukuran_byte": 78413
+      "ukuran_byte": 78443,
+      "ikon": "ikon/durian.webp"
     },
     {
       "kode": "gambir",
       "nama": "Gambir",
       "versi": 1,
-      "ukuran_byte": 156930
+      "ukuran_byte": 156960,
+      "ikon": "ikon/gambir.webp"
     },
     {
       "kode": "jambu-biji",
       "nama": "Jambu biji",
       "versi": 1,
-      "ukuran_byte": 32183
+      "ukuran_byte": 32217,
+      "ikon": "ikon/jambu-biji.webp"
     },
     {
       "kode": "jambu-mete",
       "nama": "Jambu mete",
       "versi": 1,
-      "ukuran_byte": 109771
+      "ukuran_byte": 109805,
+      "ikon": "ikon/jambu-mete.webp"
     },
     {
       "kode": "jeruk",
       "nama": "Jeruk",
       "versi": 2,
-      "ukuran_byte": 166825
+      "ukuran_byte": 166854,
+      "ikon": "ikon/jeruk.webp"
     },
     {
       "kode": "kakao",
       "nama": "Kakao",
       "versi": 1,
-      "ukuran_byte": 131442
+      "ukuran_byte": 131471,
+      "ikon": "ikon/kakao.webp"
     },
     {
       "kode": "karet",
       "nama": "Karet",
       "versi": 1,
-      "ukuran_byte": 105859
+      "ukuran_byte": 105888,
+      "ikon": "ikon/karet.webp"
     },
     {
       "kode": "kayu-manis",
       "nama": "Kayu manis",
       "versi": 1,
-      "ukuran_byte": 60159
+      "ukuran_byte": 60193,
+      "ikon": "ikon/kayu-manis.webp"
     },
     {
       "kode": "kelapa",
       "nama": "Kelapa",
       "versi": 1,
-      "ukuran_byte": 90986
+      "ukuran_byte": 91016,
+      "ikon": "ikon/kelapa.webp"
     },
     {
       "kode": "kelengkeng",
       "nama": "Kelengkeng",
       "versi": 1,
-      "ukuran_byte": 119791
+      "ukuran_byte": 119825,
+      "ikon": "ikon/kelengkeng.webp"
     },
     {
       "kode": "kemiri",
       "nama": "Kemiri",
       "versi": 1,
-      "ukuran_byte": 102296
+      "ukuran_byte": 102326,
+      "ikon": "ikon/kemiri.webp"
     },
     {
       "kode": "lada",
       "nama": "Lada",
       "versi": 1,
-      "ukuran_byte": 69996
+      "ukuran_byte": 70024,
+      "ikon": "ikon/lada.webp"
     },
     {
       "kode": "mangga",
       "nama": "Mangga",
       "versi": 1,
-      "ukuran_byte": 61235
+      "ukuran_byte": 61265,
+      "ikon": "ikon/mangga.webp"
     },
     {
       "kode": "manggis",
       "nama": "Manggis",
       "versi": 1,
-      "ukuran_byte": 180615
+      "ukuran_byte": 180646,
+      "ikon": "ikon/manggis.webp"
     },
     {
       "kode": "markisa",
       "nama": "Markisa",
       "versi": 1,
-      "ukuran_byte": 131242
+      "ukuran_byte": 131273,
+      "ikon": "ikon/markisa.webp"
     },
     {
       "kode": "nangka",
       "nama": "Nangka",
       "versi": 1,
-      "ukuran_byte": 161108
+      "ukuran_byte": 161138,
+      "ikon": "ikon/nangka.webp"
     },
     {
       "kode": "nilam",
       "nama": "Nilam",
       "versi": 1,
-      "ukuran_byte": 152382
+      "ukuran_byte": 152411,
+      "ikon": "ikon/nilam.webp"
     },
     {
       "kode": "pala",
       "nama": "Pala",
       "versi": 1,
-      "ukuran_byte": 79726
+      "ukuran_byte": 79754,
+      "ikon": "ikon/pala.webp"
     },
     {
       "kode": "pepaya",
       "nama": "Pepaya",
       "versi": 1,
-      "ukuran_byte": 123857
+      "ukuran_byte": 123887,
+      "ikon": "ikon/pepaya.webp"
     },
     {
       "kode": "pinang",
       "nama": "Pinang",
       "versi": 1,
-      "ukuran_byte": 120749
+      "ukuran_byte": 120779,
+      "ikon": "ikon/pinang.webp"
     },
     {
       "kode": "pisang",
       "nama": "Pisang",
       "versi": 1,
-      "ukuran_byte": 152825
+      "ukuran_byte": 152855,
+      "ikon": "ikon/pisang.webp"
     },
     {
       "kode": "rambutan",
       "nama": "Rambutan",
       "versi": 1,
-      "ukuran_byte": 97893
+      "ukuran_byte": 97925,
+      "ikon": "ikon/rambutan.webp"
     },
     {
       "kode": "salak",
       "nama": "Salak",
       "versi": 1,
-      "ukuran_byte": 55438
+      "ukuran_byte": 55467,
+      "ikon": "ikon/salak.webp"
     },
     {
       "kode": "sawit",
       "nama": "Sawit",
       "versi": 3,
-      "ukuran_byte": 280105
+      "ukuran_byte": 280134,
+      "ikon": "ikon/sawit.webp"
     },
     {
       "kode": "teh",
       "nama": "Teh",
       "versi": 1,
-      "ukuran_byte": 181801
+      "ukuran_byte": 181828,
+      "ikon": "ikon/teh.webp"
     },
     {
       "kode": "vanili",
       "nama": "Vanili",
       "versi": 1,
-      "ukuran_byte": 175111
+      "ukuran_byte": 175141,
+      "ikon": "ikon/vanili.webp"
     }
   ]
 }

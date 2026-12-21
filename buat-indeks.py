@@ -13,6 +13,7 @@ for berkas in sorted(dir.glob("*.json")):
         "nama": d["nama"],
         "versi": d["versi"],
         "ukuran_byte": berkas.stat().st_size + (gambar.stat().st_size if gambar and gambar.exists() else 0),
+        **({"ikon": d["ikon"]} if d.get("ikon") else {}),
     })
 urutan = {"kopi": 0}
 daftar.sort(key=lambda k: (urutan.get(k["kode"], 1), k["nama"]))

@@ -1,6 +1,6 @@
 ---
 import Dasar from '../layouts/Dasar.astro';
-import { SITUS, PLAY, MASUKAN, teks, type Bahasa } from '../teks';
+import { SITUS, PLAY, MASUKAN, KODE_KOMODITAS, teks, type Bahasa } from '../teks';
 
 interface Props { bahasa: Bahasa }
 const { bahasa } = Astro.props;
@@ -98,9 +98,22 @@ const lb = t.layar.alt;
 
   <section id="komoditas" class="komoditas" aria-labelledby="kom-j">
     <div class="wadah kom-isi">
-      <h2 id="kom-j">{t.komoditas.h2}</h2>
-      <p>{t.komoditas.sub}</p>
-      <ul class="daftar-kom">{t.komoditas.daftar.map((k) => <li>{k}</li>)}</ul>
+      <div class="kom-teks">
+        <h2 id="kom-j">{t.komoditas.h2}</h2>
+        <p>{t.komoditas.sub}</p>
+      </div>
+      <ul class="daftar-kom">
+        {t.komoditas.daftar.map((nama, i) => (
+          <li>
+            <img src={`/katalog/ikon/${KODE_KOMODITAS[i]}.webp`} width="256" height="256" alt="" loading="lazy" decoding="async" />
+            <span>{nama}</span>
+            {i === 0 && <small>{t.komoditas.bawaan}</small>}
+          </li>
+        ))}
+        <li class="kom-lagi">
+          <a href={MASUKAN}><b aria-hidden="true">+</b><span>{t.komoditas.menyusul}</span><small>{t.komoditas.usul}</small></a>
+        </li>
+      </ul>
     </div>
     <img {...gambar('komoditas', 1200, 2172)} sizes="100vw" width="2172" height="724" alt={t.komoditas.alt} loading="lazy" />
   </section>
